@@ -1,0 +1,23 @@
+{
+  "student_id": "demo_001",
+  "generated_at": "2026-06-09T00:00:00Z",
+  "target_countries": [
+    "GB",
+    "DE",
+    "NL"
+  ],
+  "target_intake": {
+    "semester": "Fall",
+    "year": 2026
+  },
+  "summary": {
+    "requested_areas": [
+      "computer vision",
+      "medical imaging",
+      "representation learning"
+    ],
+    "recommendation_count": 0,
+    "country_coverage_ok": true
+  },
+  "shortlist": []
+}

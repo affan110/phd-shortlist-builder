@@ -1,0 +1,39 @@
+{
+  "student_id": "demo_001",
+  "education_history": [
+    {
+      "degree": "B.Tech",
+      "institution": "Example Institute of Technology",
+      "grade": "8.8/10",
+      "thesis": "A study of efficient neural networks for image analysis"
+    }
+  ],
+  "skills": [
+    "machine learning",
+    "python",
+    "deep learning",
+    "computer vision",
+    "NLP"
+  ],
+  "projects": [
+    "Built a document retrieval system for educational content",
+    "Implemented an image classification model for medical scans"
+  ],
+  "publications": [],
+  "research_interests": [
+    "computer vision",
+    "medical imaging",
+    "representation learning"
+  ],
+  "target_countries": [
+    "GB",
+    "DE",
+    "NL"
+  ],
+  "target_intake": {
+    "semester": "Fall",
+    "year": 2026
+  },
+  "intro_call_summary": "Interested in supervised research with strong applied ML and imaging components.",
+  "raw_resume_text": "Python, PyTorch, CNNs, transformers, image classification, retrieval."
+}

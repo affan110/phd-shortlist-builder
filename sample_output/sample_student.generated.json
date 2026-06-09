@@ -1,0 +1,4830 @@
+{
+  "student_id": "demo_001",
+  "generated_at": "2026-06-09T13:53:18Z",
+  "target_countries": [
+    "DE",
+    "GB",
+    "NL"
+  ],
+  "target_intake": {
+    "semester": "Fall",
+    "year": 2026
+  },
+  "summary": {
+    "requested_areas": [
+      "computer vision",
+      "medical imaging",
+      "representation learning"
+    ],
+    "recommendation_count": 120,
+    "country_coverage_ok": true
+  },
+  "shortlist": [
+    {
+      "rank": 1,
+      "supervisor_id": "https://openalex.org/A5051710693",
+      "name": "Muhammet Deveci",
+      "institution": "University College London",
+      "country": "GB",
+      "contact_email": null,
+      "research_focus": [
+        "Computer science",
+        "Mathematics",
+        "Artificial intelligence",
+        "Fuzzy logic",
+        "Engineering"
+      ],
+      "area": "computer vision",
+      "tier": "target",
+      "scores": {
+        "overall": 0.623,
+        "relevance": 0.4082,
+        "seniority": 1.0,
+        "evidence": 1.0,
+        "recent": 0.8,
+        "feedback_prior": 0.0,
+        "institution_prior": 0.0,
+        "area_prior": 0.0,
+        "country": "GB"
+      },
+      "evidence": [
+        {
+          "kind": "paper",
+          "title": "A review of convolutional neural networks in computer vision",
+          "url": "https://doi.org/10.1007/s10462-024-10721-6",
+          "year": 2024,
+          "match_reason": "Matches computer vision through title/concept overlap and appears in a target-country authorship."
+        }
+      ],
+      "why_match": "Muhammet Deveci's paper 'A review of convolutional neural networks in computer vision' aligns with your focus on computer vision; it connects well to your background in computer vision. This makes the outreach specific rather than generic.",
+      "linked_phd_programs": []
+    },
+    {
+      "rank": 2,
+      "supervisor_id": "https://openalex.org/A5082106258",
+      "name": "Sébastien Ourselin",
+      "institution": "King's College London",
+      "country": "GB",
+      "contact_email": null,
+      "research_focus": [
+        "Medicine",
+        "Computer science",
+        "Artificial intelligence",
+        "Computer vision",
+        "Radiology"
+      ],
+      "area": "medical imaging",
+      "tier": "target",
+      "scores": {
+        "overall": 0.621,
+        "relevance": 0.4472,
+        "seniority": 1.0,
+        "evidence": 1.0,
+        "recent": 0.6,
+        "feedback_prior": 0.0,
+        "institution_prior": 0.0,
+        "area_prior": 0.0,
+        "country": "GB"
+      },
+      "evidence": [
+        {
+          "kind": "paper",
+          "title": "The Medical Segmentation Decathlon",
+          "url": "https://doi.org/10.1038/s41467-022-30695-9",
+          "year": 2022,
+          "match_reason": "Matches medical imaging through title/concept overlap and appears in a target-country authorship."
+        },
+        {
+          "kind": "paper",
+          "title": "TorchIO: A Python library for efficient loading, preprocessing, augmentation and patch-based sampling of medical images in deep learning",
+          "url": "https://doi.org/10.1016/j.cmpb.2021.106236",
+          "year": 2021,
+          "match_reason": "Matches medical imaging through title/concept overlap and appears in a target-country authorship."
+        },
+        {
+          "kind": "paper",
+          "title": "NiftyNet: a deep-learning platform for medical imaging",
+          "url": "https://doi.org/10.1016/j.cmpb.2018.01.025",
+          "year": 2018,
+          "match_reason": "Matches medical imaging through title/concept overlap and appears in a target-country authorship."
+        }
+      ],
+      "why_match": "Sébastien Ourselin's paper 'The Medical Segmentation Decathlon' aligns with your focus on medical imaging; it connects well to your background in medical imaging. This makes the outreach specific rather than generic.",
+      "linked_phd_programs": []
+    },
+    {
+      "rank": 3,
+      "supervisor_id": "https://openalex.org/A5077080413",
+      "name": "M. Jorge Cardoso",
+      "institution": "King's College London",
+      "country": "GB",
+      "contact_email": null,
+      "research_focus": [
+        "Medicine",
+        "Computer science",
+        "Artificial intelligence",
+        "Magnetic resonance imaging",
+        "Radiology"
+      ],
+      "area": "medical imaging",
+      "tier": "target",
+      "scores": {
+        "overall": 0.621,
+        "relevance": 0.4472,
+        "seniority": 1.0,
+        "evidence": 1.0,
+        "recent": 0.6,
+        "feedback_prior": 0.0,
+        "institution_prior": 0.0,
+        "area_prior": 0.0,
+        "country": "GB"
+      },
+      "evidence": [
+        {
+          "kind": "paper",
+          "title": "The Medical Segmentation Decathlon",
+          "url": "https://doi.org/10.1038/s41467-022-30695-9",
+          "year": 2022,
+          "match_reason": "Matches medical imaging through title/concept overlap and appears in a target-country authorship."
+        },
+        {
+          "kind": "paper",
+          "title": "NiftyNet: a deep-learning platform for medical imaging",
+          "url": "https://doi.org/10.1016/j.cmpb.2018.01.025",
+          "year": 2018,
+          "match_reason": "Matches medical imaging through title/concept overlap and appears in a target-country authorship."
+        }
+      ],
+      "why_match": "M. Jorge Cardoso's paper 'The Medical Segmentation Decathlon' aligns with your focus on medical imaging; it connects well to your background in medical imaging. This makes the outreach specific rather than generic.",
+      "linked_phd_programs": []
+    },
+    {
+      "rank": 4,
+      "supervisor_id": "https://openalex.org/A5016606943",
+      "name": "Andreas Geiger",
+      "institution": "Max Planck Institute for Intelligent Systems",
+      "country": "DE",
+      "contact_email": null,
+      "research_focus": [
+        "Computer science",
+        "Artificial intelligence",
+        "Computer vision",
+        "Image (mathematics)",
+        "Mathematics"
+      ],
+      "area": "computer vision",
+      "tier": "reach",
+      "scores": {
+        "overall": 0.6198,
+        "relevance": 0.5,
+        "seniority": 0.9838,
+        "evidence": 1.0,
+        "recent": 0.4,
+        "feedback_prior": 0.0,
+        "institution_prior": 0.0,
+        "area_prior": 0.0,
+        "country": "DE"
+      },
+      "evidence": [
+        {
+          "kind": "paper",
+          "title": "Computer Vision for Autonomous Vehicles",
+          "url": "https://doi.org/10.1561/0600000079",
+          "year": 2020,
+          "match_reason": "Matches computer vision through title/concept overlap and appears in a target-country authorship."
+        }
+      ],
+      "why_match": "Andreas Geiger's paper 'Computer Vision for Autonomous Vehicles' aligns with your focus on computer vision; it connects well to your background in computer vision. This makes the outreach specific rather than generic.",
+      "linked_phd_programs": []
+    },
+    {
+      "rank": 5,
+      "supervisor_id": "https://openalex.org/A5027171279",
+      "name": "Nicu Sebe",
+      "institution": "University of Amsterdam",
+      "country": "NL",
+      "contact_email": null,
+      "research_focus": [
+        "Computer science",
+        "Artificial intelligence",
+        "Computer vision",
+        "Pattern recognition (psychology)",
+        "Mathematics"
+      ],
+      "area": "computer vision",
+      "tier": "reach",
+      "scores": {
+        "overall": 0.6198,
+        "relevance": 0.5774,
+        "seniority": 1.0,
+        "evidence": 1.0,
+        "recent": 0.0,
+        "feedback_prior": 0.0,
+        "institution_prior": 0.0,
+        "area_prior": 0.0,
+        "country": "NL"
+      },
+      "evidence": [
+        {
+          "kind": "paper",
+          "title": "Machine Learning in Computer Vision",
+          "url": "https://doi.org/10.1007/1-4020-3275-7",
+          "year": 2005,
+          "match_reason": "Matches computer vision through title/concept overlap and appears in a target-country authorship."
+        }
+      ],
+      "why_match": "Nicu Sebe's paper 'Machine Learning in Computer Vision' aligns with your focus on computer vision; it connects well to your background in machine. This makes the outreach specific rather than generic.",
+      "linked_phd_programs": []
+    },
+    {
+      "rank": 6,
+      "supervisor_id": "https://openalex.org/A5080553022",
+      "name": "Stefanos Zafeiriou",
+      "institution": "Imperial College London",
+      "country": "GB",
+      "contact_email": null,
+      "research_focus": [
+        "Computer science",
+        "Artificial intelligence",
+        "Pattern recognition (psychology)",
+        "Computer vision",
+        "Mathematics"
+      ],
+      "area": "computer vision",
+      "tier": "reach",
+      "scores": {
+        "overall": 0.613,
+        "relevance": 0.4472,
+        "seniority": 1.0,
+        "evidence": 1.0,
+        "recent": 0.5,
+        "feedback_prior": 0.0,
+        "institution_prior": 0.0,
+        "area_prior": 0.0,
+        "country": "GB"
+      },
+      "evidence": [
+        {
+          "kind": "paper",
+          "title": "Tensor Methods in Computer Vision and Deep Learning",
+          "url": "https://doi.org/10.1109/jproc.2021.3074329",
+          "year": 2021,
+          "match_reason": "Matches computer vision through title/concept overlap and appears in a target-country authorship."
+        }
+      ],
+      "why_match": "Stefanos Zafeiriou's paper 'Tensor Methods in Computer Vision and Deep Learning' aligns with your focus on computer vision; it connects well to your background in computer vision. This makes the outreach specific rather than generic.",
+      "linked_phd_programs": []
+    },
+    {
+      "rank": 7,
+      "supervisor_id": "https://openalex.org/A5027292126",
+      "name": "Klaus Maier‐Hein",
+      "institution": "German Cancer Research Center",
+      "country": "DE",
+      "contact_email": null,
+      "research_focus": [
+        "Medicine",
+        "Computer science",
+        "Artificial intelligence",
+        "Radiology",
+        "Mathematics"
+      ],
+      "area": "medical imaging",
+      "tier": "reach",
+      "scores": {
+        "overall": 0.607,
+        "relevance": 0.4082,
+        "seniority": 1.0,
+        "evidence": 1.0,
+        "recent": 0.6,
+        "feedback_prior": 0.0,
+        "institution_prior": 0.0,
+        "area_prior": 0.0,
+        "country": "DE"
+      },
+      "evidence": [
+        {
+          "kind": "paper",
+          "title": "The Image Biomarker Standardization Initiative: Standardized Quantitative Radiomics for High-Throughput Image-based Phenotyping",
+          "url": "https://doi.org/10.1148/radiol.2020191145",
+          "year": 2020,
+          "match_reason": "Matches medical imaging through title/concept overlap and appears in a target-country authorship."
+        },
+        {
+          "kind": "paper",
+          "title": "The Medical Segmentation Decathlon",
+          "url": "https://doi.org/10.1038/s41467-022-30695-9",
+          "year": 2022,
+          "match_reason": "Matches medical imaging through title/concept overlap and appears in a target-country authorship."
+        },
+        {
+          "kind": "paper",
+          "title": "The Medical Imaging Interaction Toolkit: challenges and advances",
+          "url": "https://doi.org/10.1007/s11548-013-0840-8",
+          "year": 2013,
+          "match_reason": "Matches medical imaging through title/concept overlap and appears in a target-country authorship."
+        }
+      ],
+      "why_match": "Klaus Maier‐Hein's paper 'The Image Biomarker Standardization Initiative: Standardized Quantitative Radiomics for High-Throughput Image-based Phenotyping' aligns with your focus on medical imaging; it connects well to your background in medical imaging. This makes the outreach specific rather than generic.",
+      "linked_phd_programs": []
+    },
+    {
+      "rank": 8,
+      "supervisor_id": "https://openalex.org/A5023493127",
+      "name": "Lena Maier‐Hein",
+      "institution": "Heidelberg University",
+      "country": "DE",
+      "contact_email": null,
+      "research_focus": [
+        "Medicine",
+        "Computer science",
+        "Artificial intelligence",
+        "Computer vision",
+        "Mathematics"
+      ],
+      "area": "medical imaging",
+      "tier": "reach",
+      "scores": {
+        "overall": 0.6053,
+        "relevance": 0.4082,
+        "seniority": 0.9935,
+        "evidence": 1.0,
+        "recent": 0.6,
+        "feedback_prior": 0.0,
+        "institution_prior": 0.0,
+        "area_prior": 0.0,
+        "country": "DE"
+      },
+      "evidence": [
+        {
+          "kind": "paper",
+          "title": "The Medical Segmentation Decathlon",
+          "url": "https://doi.org/10.1038/s41467-022-30695-9",
+          "year": 2022,
+          "match_reason": "Matches medical imaging through title/concept overlap and appears in a target-country authorship."
+        },
+        {
+          "kind": "paper",
+          "title": "The Medical Imaging Interaction Toolkit: challenges and advances",
+          "url": "https://doi.org/10.1007/s11548-013-0840-8",
+          "year": 2013,
+          "match_reason": "Matches medical imaging through title/concept overlap and appears in a target-country authorship."
+        }
+      ],
+      "why_match": "Lena Maier‐Hein's paper 'The Medical Segmentation Decathlon' aligns with your focus on medical imaging; it connects well to your background in medical imaging. This makes the outreach specific rather than generic.",
+      "linked_phd_programs": []
+    },
+    {
+      "rank": 9,
+      "supervisor_id": "https://openalex.org/A5016047550",
+      "name": "Ronald M. Summers",
+      "institution": "University College London",
+      "country": "GB",
+      "contact_email": null,
+      "research_focus": [
+        "Medicine",
+        "Computer science",
+        "Artificial intelligence",
+        "Radiology",
+        "Pattern recognition (psychology)"
+      ],
+      "area": "medical imaging",
+      "tier": "reach",
+      "scores": {
+        "overall": 0.605,
+        "relevance": 0.4472,
+        "seniority": 1.0,
+        "evidence": 1.0,
+        "recent": 0.4,
+        "feedback_prior": 0.0,
+        "institution_prior": 0.0,
+        "area_prior": 0.0,
+        "country": "GB"
+      },
+      "evidence": [
+        {
+          "kind": "paper",
+          "title": "Preparing Medical Imaging Data for Machine Learning",
+          "url": "https://doi.org/10.1148/radiol.2020192224",
+          "year": 2020,
+          "match_reason": "Matches medical imaging through title/concept overlap and appears in a target-country authorship."
+        }
+      ],
+      "why_match": "Ronald M. Summers's paper 'Preparing Medical Imaging Data for Machine Learning' aligns with your focus on medical imaging; it connects well to your background in machine. This makes the outreach specific rather than generic.",
+      "linked_phd_programs": []
+    },
+    {
+      "rank": 10,
+      "supervisor_id": "https://openalex.org/A5004965117",
+      "name": "Daniel L. Rubin",
+      "institution": "University College London",
+      "country": "GB",
+      "contact_email": null,
+      "research_focus": [
+        "Medicine",
+        "Computer science",
+        "Artificial intelligence",
+        "Radiology",
+        "Internal medicine"
+      ],
+      "area": "medical imaging",
+      "tier": "reach",
+      "scores": {
+        "overall": 0.605,
+        "relevance": 0.4472,
+        "seniority": 1.0,
+        "evidence": 1.0,
+        "recent": 0.4,
+        "feedback_prior": 0.0,
+        "institution_prior": 0.0,
+        "area_prior": 0.0,
+        "country": "GB"
+      },
+      "evidence": [
+        {
+          "kind": "paper",
+          "title": "Preparing Medical Imaging Data for Machine Learning",
+          "url": "https://doi.org/10.1148/radiol.2020192224",
+          "year": 2020,
+          "match_reason": "Matches medical imaging through title/concept overlap and appears in a target-country authorship."
+        }
+      ],
+      "why_match": "Daniel L. Rubin's paper 'Preparing Medical Imaging Data for Machine Learning' aligns with your focus on medical imaging; it connects well to your background in machine. This makes the outreach specific rather than generic.",
+      "linked_phd_programs": []
+    },
+    {
+      "rank": 11,
+      "supervisor_id": "https://openalex.org/A5008914452",
+      "name": "Dominik Fleischmann",
+      "institution": "University College London",
+      "country": "GB",
+      "contact_email": null,
+      "research_focus": [
+        "Medicine",
+        "Cardiology",
+        "Internal medicine",
+        "Surgery",
+        "Radiology"
+      ],
+      "area": "medical imaging",
+      "tier": "reach",
+      "scores": {
+        "overall": 0.6041,
+        "relevance": 0.4472,
+        "seniority": 0.9965,
+        "evidence": 1.0,
+        "recent": 0.4,
+        "feedback_prior": 0.0,
+        "institution_prior": 0.0,
+        "area_prior": 0.0,
+        "country": "GB"
+      },
+      "evidence": [
+        {
+          "kind": "paper",
+          "title": "Preparing Medical Imaging Data for Machine Learning",
+          "url": "https://doi.org/10.1148/radiol.2020192224",
+          "year": 2020,
+          "match_reason": "Matches medical imaging through title/concept overlap and appears in a target-country authorship."
+        }
+      ],
+      "why_match": "Dominik Fleischmann's paper 'Preparing Medical Imaging Data for Machine Learning' aligns with your focus on medical imaging; it connects well to your background in machine. This makes the outreach specific rather than generic.",
+      "linked_phd_programs": []
+    },
+    {
+      "rank": 12,
+      "supervisor_id": "https://openalex.org/A5044005697",
+      "name": "Bernhard Schölkopf",
+      "institution": "Max Planck Institute for Intelligent Systems",
+      "country": "DE",
+      "contact_email": null,
+      "research_focus": [
+        "Computer science",
+        "Physics",
+        "Mathematics",
+        "Artificial intelligence",
+        "Machine learning"
+      ],
+      "area": "representation learning",
+      "tier": "reach",
+      "scores": {
+        "overall": 0.599,
+        "relevance": 0.4082,
+        "seniority": 1.0,
+        "evidence": 1.0,
+        "recent": 0.5,
+        "feedback_prior": 0.0,
+        "institution_prior": 0.0,
+        "area_prior": 0.0,
+        "country": "DE"
+      },
+      "evidence": [
+        {
+          "kind": "paper",
+          "title": "Toward Causal Representation Learning",
+          "url": "https://doi.org/10.1109/jproc.2021.3058954",
+          "year": 2021,
+          "match_reason": "Matches representation learning through title/concept overlap and appears in a target-country authorship."
+        }
+      ],
+      "why_match": "Bernhard Schölkopf's paper 'Toward Causal Representation Learning' aligns with your focus on representation learning; it connects well to your background in representation learning. This makes the outreach specific rather than generic.",
+      "linked_phd_programs": []
+    },
+    {
+      "rank": 13,
+      "supervisor_id": "https://openalex.org/A5037731495",
+      "name": "Florian Leese",
+      "institution": "University of Duisburg-Essen",
+      "country": "DE",
+      "contact_email": null,
+      "research_focus": [
+        "Biology",
+        "Biodiversity",
+        "Ecology",
+        "Gene",
+        "Genetics"
+      ],
+      "area": "computer vision",
+      "tier": "reach",
+      "scores": {
+        "overall": 0.5966,
+        "relevance": 0.4082,
+        "seniority": 0.9909,
+        "evidence": 1.0,
+        "recent": 0.5,
+        "feedback_prior": 0.0,
+        "institution_prior": 0.0,
+        "area_prior": 0.0,
+        "country": "DE"
+      },
+      "evidence": [
+        {
+          "kind": "paper",
+          "title": "Deep learning and computer vision will transform entomology",
+          "url": "https://doi.org/10.1073/pnas.2002545117",
+          "year": 2021,
+          "match_reason": "Matches computer vision through title/concept overlap and appears in a target-country authorship."
+        }
+      ],
+      "why_match": "Florian Leese's paper 'Deep learning and computer vision will transform entomology' aligns with your focus on computer vision; it connects well to your background in computer vision. This makes the outreach specific rather than generic.",
+      "linked_phd_programs": []
+    },
+    {
+      "rank": 14,
+      "supervisor_id": "https://openalex.org/A5100740143",
+      "name": "Xuelong Li",
+      "institution": "Birkbeck, University of London",
+      "country": "GB",
+      "contact_email": null,
+      "research_focus": [
+        "Computer science",
+        "Computer vision",
+        "Artificial intelligence",
+        "Pattern recognition (psychology)",
+        "Mathematics"
+      ],
+      "area": "computer vision",
+      "tier": "reach",
+      "scores": {
+        "overall": 0.592,
+        "relevance": 0.5,
+        "seniority": 1.0,
+        "evidence": 1.0,
+        "recent": 0.0,
+        "feedback_prior": 0.0,
+        "institution_prior": 0.0,
+        "area_prior": 0.0,
+        "country": "GB"
+      },
+      "evidence": [
+        {
+          "kind": "paper",
+          "title": "Computer vision and pattern recognition",
+          "url": "https://doi.org/10.1080/00207160701303912",
+          "year": 2007,
+          "match_reason": "Matches computer vision through title/concept overlap and appears in a target-country authorship."
+        }
+      ],
+      "why_match": "Xuelong Li's paper 'Computer vision and pattern recognition' aligns with your focus on computer vision; it connects well to your background in computer vision. This makes the outreach specific rather than generic.",
+      "linked_phd_programs": []
+    },
+    {
+      "rank": 15,
+      "supervisor_id": "https://openalex.org/A5022183918",
+      "name": "Xiaoyi Jiang",
+      "institution": "University of Münster",
+      "country": "DE",
+      "contact_email": null,
+      "research_focus": [
+        "Computer science",
+        "Computer vision",
+        "Artificial intelligence",
+        "Pattern recognition (psychology)",
+        "Mathematics"
+      ],
+      "area": "computer vision",
+      "tier": "reach",
+      "scores": {
+        "overall": 0.592,
+        "relevance": 0.5,
+        "seniority": 1.0,
+        "evidence": 1.0,
+        "recent": 0.0,
+        "feedback_prior": 0.0,
+        "institution_prior": 0.0,
+        "area_prior": 0.0,
+        "country": "DE"
+      },
+      "evidence": [
+        {
+          "kind": "paper",
+          "title": "Computer vision and pattern recognition",
+          "url": "https://doi.org/10.1080/00207160701303912",
+          "year": 2007,
+          "match_reason": "Matches computer vision through title/concept overlap and appears in a target-country authorship."
+        }
+      ],
+      "why_match": "Xiaoyi Jiang's paper 'Computer vision and pattern recognition' aligns with your focus on computer vision; it connects well to your background in computer vision. This makes the outreach specific rather than generic.",
+      "linked_phd_programs": []
+    },
+    {
+      "rank": 16,
+      "supervisor_id": "https://openalex.org/A5082445591",
+      "name": "Simon Arridge",
+      "institution": "University College London",
+      "country": "GB",
+      "contact_email": null,
+      "research_focus": [
+        "Mathematics",
+        "Physics",
+        "Optics",
+        "Computer science",
+        "Artificial intelligence"
+      ],
+      "area": "medical imaging",
+      "tier": "reach",
+      "scores": {
+        "overall": 0.592,
+        "relevance": 0.5,
+        "seniority": 1.0,
+        "evidence": 1.0,
+        "recent": 0.0,
+        "feedback_prior": 0.0,
+        "institution_prior": 0.0,
+        "area_prior": 0.0,
+        "country": "GB"
+      },
+      "evidence": [
+        {
+          "kind": "paper",
+          "title": "Optical tomography in medical imaging",
+          "url": "https://doi.org/10.1088/0266-5611/15/2/022",
+          "year": 1999,
+          "match_reason": "Matches medical imaging through title/concept overlap and appears in a target-country authorship."
+        }
+      ],
+      "why_match": "Simon Arridge's paper 'Optical tomography in medical imaging' aligns with your focus on medical imaging; it connects well to your background in medical imaging. This makes the outreach specific rather than generic.",
+      "linked_phd_programs": []
+    },
+    {
+      "rank": 17,
+      "supervisor_id": "https://openalex.org/A5051070119",
+      "name": "Marcus R. Makowski",
+      "institution": "Technical University of Munich",
+      "country": "DE",
+      "contact_email": null,
+      "research_focus": [
+        "Medicine",
+        "Magnetic resonance imaging",
+        "Internal medicine",
+        "Nuclear medicine",
+        "Radiology"
+      ],
+      "area": "medical imaging",
+      "tier": "reach",
+      "scores": {
+        "overall": 0.591,
+        "relevance": 0.4082,
+        "seniority": 1.0,
+        "evidence": 1.0,
+        "recent": 0.4,
+        "feedback_prior": 0.0,
+        "institution_prior": 0.0,
+        "area_prior": 0.0,
+        "country": "DE"
+      },
+      "evidence": [
+        {
+          "kind": "paper",
+          "title": "Secure, privacy-preserving and federated machine learning in medical imaging",
+          "url": "https://doi.org/10.1038/s42256-020-0186-1",
+          "year": 2020,
+          "match_reason": "Matches medical imaging through title/concept overlap and appears in a target-country authorship."
+        }
+      ],
+      "why_match": "Marcus R. Makowski's paper 'Secure, privacy-preserving and federated machine learning in medical imaging' aligns with your focus on medical imaging; it connects well to your background in machine. This makes the outreach specific rather than generic.",
+      "linked_phd_programs": []
+    },
+    {
+      "rank": 18,
+      "supervisor_id": "https://openalex.org/A5028279799",
+      "name": "Tom Vercauteren",
+      "institution": "Wellcome / EPSRC Centre for Interventional and Surgical Sciences",
+      "country": "GB",
+      "contact_email": null,
+      "research_focus": [
+        "Medicine",
+        "Computer science",
+        "Artificial intelligence",
+        "Computer vision",
+        "Physics"
+      ],
+      "area": "medical imaging",
+      "tier": "reach",
+      "scores": {
+        "overall": 0.589,
+        "relevance": 0.4472,
+        "seniority": 1.0,
+        "evidence": 1.0,
+        "recent": 0.2,
+        "feedback_prior": 0.0,
+        "institution_prior": 0.0,
+        "area_prior": 0.0,
+        "country": "GB"
+      },
+      "evidence": [
+        {
+          "kind": "paper",
+          "title": "NiftyNet: a deep-learning platform for medical imaging",
+          "url": "https://doi.org/10.1016/j.cmpb.2018.01.025",
+          "year": 2018,
+          "match_reason": "Matches medical imaging through title/concept overlap and appears in a target-country authorship."
+        }
+      ],
+      "why_match": "Tom Vercauteren's paper 'NiftyNet: a deep-learning platform for medical imaging' aligns with your focus on medical imaging; it connects well to your background in medical imaging. This makes the outreach specific rather than generic.",
+      "linked_phd_programs": []
+    },
+    {
+      "rank": 19,
+      "supervisor_id": "https://openalex.org/A5018652821",
+      "name": "Marc Modat",
+      "institution": "University College London",
+      "country": "GB",
+      "contact_email": null,
+      "research_focus": [
+        "Medicine",
+        "Computer science",
+        "Artificial intelligence",
+        "Internal medicine",
+        "Radiology"
+      ],
+      "area": "medical imaging",
+      "tier": "reach",
+      "scores": {
+        "overall": 0.589,
+        "relevance": 0.4472,
+        "seniority": 1.0,
+        "evidence": 1.0,
+        "recent": 0.2,
+        "feedback_prior": 0.0,
+        "institution_prior": 0.0,
+        "area_prior": 0.0,
+        "country": "GB"
+      },
+      "evidence": [
+        {
+          "kind": "paper",
+          "title": "NiftyNet: a deep-learning platform for medical imaging",
+          "url": "https://doi.org/10.1016/j.cmpb.2018.01.025",
+          "year": 2018,
+          "match_reason": "Matches medical imaging through title/concept overlap and appears in a target-country authorship."
+        }
+      ],
+      "why_match": "Marc Modat's paper 'NiftyNet: a deep-learning platform for medical imaging' aligns with your focus on medical imaging; it connects well to your background in medical imaging. This makes the outreach specific rather than generic.",
+      "linked_phd_programs": []
+    },
+    {
+      "rank": 20,
+      "supervisor_id": "https://openalex.org/A5044422433",
+      "name": "Carole H. Sudre",
+      "institution": "University College London",
+      "country": "GB",
+      "contact_email": null,
+      "research_focus": [
+        "Medicine",
+        "Disease",
+        "Psychology",
+        "Internal medicine",
+        "Radiology"
+      ],
+      "area": "medical imaging",
+      "tier": "reach",
+      "scores": {
+        "overall": 0.5875,
+        "relevance": 0.4472,
+        "seniority": 0.9944,
+        "evidence": 1.0,
+        "recent": 0.2,
+        "feedback_prior": 0.0,
+        "institution_prior": 0.0,
+        "area_prior": 0.0,
+        "country": "GB"
+      },
+      "evidence": [
+        {
+          "kind": "paper",
+          "title": "NiftyNet: a deep-learning platform for medical imaging",
+          "url": "https://doi.org/10.1016/j.cmpb.2018.01.025",
+          "year": 2018,
+          "match_reason": "Matches medical imaging through title/concept overlap and appears in a target-country authorship."
+        }
+      ],
+      "why_match": "Carole H. Sudre's paper 'NiftyNet: a deep-learning platform for medical imaging' aligns with your focus on medical imaging; it connects well to your background in medical imaging. This makes the outreach specific rather than generic.",
+      "linked_phd_programs": []
+    },
+    {
+      "rank": 21,
+      "supervisor_id": "https://openalex.org/A5065629281",
+      "name": "Les Folio",
+      "institution": "University College London",
+      "country": "GB",
+      "contact_email": null,
+      "research_focus": [
+        "Medicine",
+        "Computer science",
+        "Radiology",
+        "Internal medicine",
+        "Pathology"
+      ],
+      "area": "medical imaging",
+      "tier": "reach",
+      "scores": {
+        "overall": 0.5818,
+        "relevance": 0.4472,
+        "seniority": 0.9106,
+        "evidence": 1.0,
+        "recent": 0.4,
+        "feedback_prior": 0.0,
+        "institution_prior": 0.0,
+        "area_prior": 0.0,
+        "country": "GB"
+      },
+      "evidence": [
+        {
+          "kind": "paper",
+          "title": "Preparing Medical Imaging Data for Machine Learning",
+          "url": "https://doi.org/10.1148/radiol.2020192224",
+          "year": 2020,
+          "match_reason": "Matches medical imaging through title/concept overlap and appears in a target-country authorship."
+        }
+      ],
+      "why_match": "Les Folio's paper 'Preparing Medical Imaging Data for Machine Learning' aligns with your focus on medical imaging; it connects well to your background in machine. This makes the outreach specific rather than generic.",
+      "linked_phd_programs": []
+    },
+    {
+      "rank": 22,
+      "supervisor_id": "https://openalex.org/A5058987737",
+      "name": "Philippe Lambin",
+      "institution": "Maastricht University Medical Centre",
+      "country": "NL",
+      "contact_email": null,
+      "research_focus": [
+        "Medicine",
+        "Radiation therapy",
+        "Internal medicine",
+        "Oncology",
+        "Radiology"
+      ],
+      "area": "medical imaging",
+      "tier": "reach",
+      "scores": {
+        "overall": 0.5801,
+        "relevance": 0.378,
+        "seniority": 1.0,
+        "evidence": 1.0,
+        "recent": 0.4,
+        "feedback_prior": 0.0,
+        "institution_prior": 0.0,
+        "area_prior": 0.0,
+        "country": "NL"
+      },
+      "evidence": [
+        {
+          "kind": "paper",
+          "title": "Radiomics: Extracting more information from medical images using advanced feature analysis",
+          "url": "https://doi.org/10.1016/j.ejca.2011.11.036",
+          "year": 2012,
+          "match_reason": "Matches medical imaging through title/concept overlap and appears in a target-country authorship."
+        },
+        {
+          "kind": "paper",
+          "title": "Radiomics: the bridge between medical imaging and personalized medicine",
+          "url": "https://doi.org/10.1038/nrclinonc.2017.141",
+          "year": 2017,
+          "match_reason": "Matches medical imaging through title/concept overlap and appears in a target-country authorship."
+        },
+        {
+          "kind": "paper",
+          "title": "The Image Biomarker Standardization Initiative: Standardized Quantitative Radiomics for High-Throughput Image-based Phenotyping",
+          "url": "https://doi.org/10.1148/radiol.2020191145",
+          "year": 2020,
+          "match_reason": "Matches medical imaging through title/concept overlap and appears in a target-country authorship."
+        }
+      ],
+      "why_match": "Philippe Lambin's paper 'Radiomics: Extracting more information from medical images using advanced feature analysis' aligns with your focus on medical imaging; it connects well to your background in medical imaging. This makes the outreach specific rather than generic.",
+      "linked_phd_programs": []
+    },
+    {
+      "rank": 23,
+      "supervisor_id": "https://openalex.org/A5038969629",
+      "name": "Matthew P. Lungren",
+      "institution": "University College London",
+      "country": "GB",
+      "contact_email": null,
+      "research_focus": [
+        "Medicine",
+        "Computer science",
+        "Artificial intelligence",
+        "Machine learning",
+        "Radiology"
+      ],
+      "area": "medical imaging",
+      "tier": "reach",
+      "scores": {
+        "overall": 0.5797,
+        "relevance": 0.4472,
+        "seniority": 0.9027,
+        "evidence": 1.0,
+        "recent": 0.4,
+        "feedback_prior": 0.0,
+        "institution_prior": 0.0,
+        "area_prior": 0.0,
+        "country": "GB"
+      },
+      "evidence": [
+        {
+          "kind": "paper",
+          "title": "Preparing Medical Imaging Data for Machine Learning",
+          "url": "https://doi.org/10.1148/radiol.2020192224",
+          "year": 2020,
+          "match_reason": "Matches medical imaging through title/concept overlap and appears in a target-country authorship."
+        }
+      ],
+      "why_match": "Matthew P. Lungren's paper 'Preparing Medical Imaging Data for Machine Learning' aligns with your focus on medical imaging; it connects well to your background in machine. This makes the outreach specific rather than generic.",
+      "linked_phd_programs": []
+    },
+    {
+      "rank": 24,
+      "supervisor_id": "https://openalex.org/A5007748020",
+      "name": "Rickmer Braren",
+      "institution": "Technical University of Munich",
+      "country": "DE",
+      "contact_email": null,
+      "research_focus": [
+        "Medicine",
+        "Computer science",
+        "Artificial intelligence",
+        "Internal medicine",
+        "Radiology"
+      ],
+      "area": "medical imaging",
+      "tier": "reach",
+      "scores": {
+        "overall": 0.5787,
+        "relevance": 0.4082,
+        "seniority": 0.9528,
+        "evidence": 1.0,
+        "recent": 0.4,
+        "feedback_prior": 0.0,
+        "institution_prior": 0.0,
+        "area_prior": 0.0,
+        "country": "DE"
+      },
+      "evidence": [
+        {
+          "kind": "paper",
+          "title": "Secure, privacy-preserving and federated machine learning in medical imaging",
+          "url": "https://doi.org/10.1038/s42256-020-0186-1",
+          "year": 2020,
+          "match_reason": "Matches medical imaging through title/concept overlap and appears in a target-country authorship."
+        }
+      ],
+      "why_match": "Rickmer Braren's paper 'Secure, privacy-preserving and federated machine learning in medical imaging' aligns with your focus on medical imaging; it connects well to your background in machine. This makes the outreach specific rather than generic.",
+      "linked_phd_programs": []
+    },
+    {
+      "rank": 25,
+      "supervisor_id": "https://openalex.org/A5020597757",
+      "name": "Parashkev Nachev",
+      "institution": "National Hospital for Neurology and Neurosurgery",
+      "country": "GB",
+      "contact_email": null,
+      "research_focus": [
+        "Medicine",
+        "Computer science",
+        "Psychology",
+        "Artificial intelligence",
+        "Neuroscience"
+      ],
+      "area": "medical imaging",
+      "tier": "reach",
+      "scores": {
+        "overall": 0.5785,
+        "relevance": 0.4472,
+        "seniority": 0.9598,
+        "evidence": 1.0,
+        "recent": 0.2,
+        "feedback_prior": 0.0,
+        "institution_prior": 0.0,
+        "area_prior": 0.0,
+        "country": "GB"
+      },
+      "evidence": [
+        {
+          "kind": "paper",
+          "title": "NiftyNet: a deep-learning platform for medical imaging",
+          "url": "https://doi.org/10.1016/j.cmpb.2018.01.025",
+          "year": 2018,
+          "match_reason": "Matches medical imaging through title/concept overlap and appears in a target-country authorship."
+        }
+      ],
+      "why_match": "Parashkev Nachev's paper 'NiftyNet: a deep-learning platform for medical imaging' aligns with your focus on medical imaging; it connects well to your background in medical imaging. This makes the outreach specific rather than generic.",
+      "linked_phd_programs": []
+    },
+    {
+      "rank": 26,
+      "supervisor_id": "https://openalex.org/A5057678172",
+      "name": "Andrew Zisserman",
+      "institution": "University of Oxford",
+      "country": "GB",
+      "contact_email": null,
+      "research_focus": [
+        "Computer science",
+        "Computer vision",
+        "Artificial intelligence",
+        "Mathematics",
+        "Pattern recognition (psychology)"
+      ],
+      "area": "computer vision",
+      "tier": "reach",
+      "scores": {
+        "overall": 0.573,
+        "relevance": 0.4472,
+        "seniority": 1.0,
+        "evidence": 1.0,
+        "recent": 0.0,
+        "feedback_prior": 0.0,
+        "institution_prior": 0.0,
+        "area_prior": 0.0,
+        "country": "GB"
+      },
+      "evidence": [
+        {
+          "kind": "paper",
+          "title": "Multiple View Geometry in Computer Vision",
+          "url": "https://doi.org/10.1017/cbo9780511811685",
+          "year": 2004,
+          "match_reason": "Matches computer vision through title/concept overlap and appears in a target-country authorship."
+        },
+        {
+          "kind": "paper",
+          "title": "The Pascal Visual Object Classes (VOC) Challenge",
+          "url": "https://doi.org/10.1007/s11263-009-0275-4",
+          "year": 2009,
+          "match_reason": "Matches computer vision through title/concept overlap and appears in a target-country authorship."
+        }
+      ],
+      "why_match": "Andrew Zisserman's paper 'Multiple View Geometry in Computer Vision' aligns with your focus on computer vision; it connects well to your background in computer vision. This makes the outreach specific rather than generic.",
+      "linked_phd_programs": []
+    },
+    {
+      "rank": 27,
+      "supervisor_id": "https://openalex.org/A5054437456",
+      "name": "Sotirios A. Tsaftaris",
+      "institution": "The Alan Turing Institute",
+      "country": "GB",
+      "contact_email": null,
+      "research_focus": [
+        "Computer science",
+        "Artificial intelligence",
+        "Machine learning",
+        "Pattern recognition (psychology)",
+        "Mathematics"
+      ],
+      "area": "medical imaging",
+      "tier": "reach",
+      "scores": {
+        "overall": 0.5723,
+        "relevance": 0.378,
+        "seniority": 0.97,
+        "evidence": 1.0,
+        "recent": 0.4,
+        "feedback_prior": 0.0,
+        "institution_prior": 0.0,
+        "area_prior": 0.0,
+        "country": "GB"
+      },
+      "evidence": [
+        {
+          "kind": "paper",
+          "title": "AI in Medical Imaging Informatics: Current Challenges and Future Directions",
+          "url": "https://doi.org/10.1109/jbhi.2020.2991043",
+          "year": 2020,
+          "match_reason": "Matches medical imaging through title/concept overlap and appears in a target-country authorship."
+        }
+      ],
+      "why_match": "Sotirios A. Tsaftaris's paper 'AI in Medical Imaging Informatics: Current Challenges and Future Directions' aligns with your focus on medical imaging; it connects well to your background in medical imaging. This makes the outreach specific rather than generic.",
+      "linked_phd_programs": []
+    },
+    {
+      "rank": 28,
+      "supervisor_id": "https://openalex.org/A5018488407",
+      "name": "Stefan Bauer",
+      "institution": "Max Planck Institute for Intelligent Systems",
+      "country": "DE",
+      "contact_email": null,
+      "research_focus": [
+        "Computer science",
+        "Machine learning",
+        "Artificial intelligence",
+        "Mathematics",
+        "Physics"
+      ],
+      "area": "representation learning",
+      "tier": "reach",
+      "scores": {
+        "overall": 0.5717,
+        "relevance": 0.4082,
+        "seniority": 0.8951,
+        "evidence": 1.0,
+        "recent": 0.5,
+        "feedback_prior": 0.0,
+        "institution_prior": 0.0,
+        "area_prior": 0.0,
+        "country": "DE"
+      },
+      "evidence": [
+        {
+          "kind": "paper",
+          "title": "Toward Causal Representation Learning",
+          "url": "https://doi.org/10.1109/jproc.2021.3058954",
+          "year": 2021,
+          "match_reason": "Matches representation learning through title/concept overlap and appears in a target-country authorship."
+        }
+      ],
+      "why_match": "Stefan Bauer's paper 'Toward Causal Representation Learning' aligns with your focus on representation learning; it connects well to your background in representation learning. This makes the outreach specific rather than generic.",
+      "linked_phd_programs": []
+    },
+    {
+      "rank": 29,
+      "supervisor_id": "https://openalex.org/A5025274219",
+      "name": "Eli Gibson",
+      "institution": "Wellcome / EPSRC Centre for Interventional and Surgical Sciences",
+      "country": "GB",
+      "contact_email": null,
+      "research_focus": [
+        "Medicine",
+        "Materials science",
+        "Computer science",
+        "Artificial intelligence",
+        "Physics"
+      ],
+      "area": "medical imaging",
+      "tier": "reach",
+      "scores": {
+        "overall": 0.5693,
+        "relevance": 0.4472,
+        "seniority": 0.9242,
+        "evidence": 1.0,
+        "recent": 0.2,
+        "feedback_prior": 0.0,
+        "institution_prior": 0.0,
+        "area_prior": 0.0,
+        "country": "GB"
+      },
+      "evidence": [
+        {
+          "kind": "paper",
+          "title": "NiftyNet: a deep-learning platform for medical imaging",
+          "url": "https://doi.org/10.1016/j.cmpb.2018.01.025",
+          "year": 2018,
+          "match_reason": "Matches medical imaging through title/concept overlap and appears in a target-country authorship."
+        }
+      ],
+      "why_match": "Eli Gibson's paper 'NiftyNet: a deep-learning platform for medical imaging' aligns with your focus on medical imaging; it connects well to your background in medical imaging. This makes the outreach specific rather than generic.",
+      "linked_phd_programs": []
+    },
+    {
+      "rank": 30,
+      "supervisor_id": "https://openalex.org/A5000554104",
+      "name": "Georgios Kaissis",
+      "institution": "Imperial College London",
+      "country": "GB",
+      "contact_email": null,
+      "research_focus": [
+        "Medicine",
+        "Computer science",
+        "Artificial intelligence",
+        "Machine learning",
+        "Data mining"
+      ],
+      "area": "medical imaging",
+      "tier": "reach",
+      "scores": {
+        "overall": 0.569,
+        "relevance": 0.4082,
+        "seniority": 0.9155,
+        "evidence": 1.0,
+        "recent": 0.4,
+        "feedback_prior": 0.0,
+        "institution_prior": 0.0,
+        "area_prior": 0.0,
+        "country": "GB"
+      },
+      "evidence": [
+        {
+          "kind": "paper",
+          "title": "Secure, privacy-preserving and federated machine learning in medical imaging",
+          "url": "https://doi.org/10.1038/s42256-020-0186-1",
+          "year": 2020,
+          "match_reason": "Matches medical imaging through title/concept overlap and appears in a target-country authorship."
+        }
+      ],
+      "why_match": "Georgios Kaissis's paper 'Secure, privacy-preserving and federated machine learning in medical imaging' aligns with your focus on medical imaging; it connects well to your background in machine. This makes the outreach specific rather than generic.",
+      "linked_phd_programs": []
+    },
+    {
+      "rank": 31,
+      "supervisor_id": "https://openalex.org/A5065798786",
+      "name": "Alexei A. Lapkin",
+      "institution": "University of Cambridge",
+      "country": "GB",
+      "contact_email": null,
+      "research_focus": [
+        "Chemistry",
+        "Materials science",
+        "Computer science",
+        "Organic chemistry",
+        "Engineering"
+      ],
+      "area": "representation learning",
+      "tier": "reach",
+      "scores": {
+        "overall": 0.5689,
+        "relevance": 0.3162,
+        "seniority": 0.981,
+        "evidence": 1.0,
+        "recent": 0.6,
+        "feedback_prior": 0.0,
+        "institution_prior": 0.0,
+        "area_prior": 0.0,
+        "country": "GB"
+      },
+      "evidence": [
+        {
+          "kind": "paper",
+          "title": "A review of molecular representation in the age of machine learning",
+          "url": "https://doi.org/10.1002/wcms.1603",
+          "year": 2022,
+          "match_reason": "Matches representation learning through title/concept overlap and appears in a target-country authorship."
+        }
+      ],
+      "why_match": "Alexei A. Lapkin's paper 'A review of molecular representation in the age of machine learning' aligns with your focus on representation learning; it connects well to your background in machine. This makes the outreach specific rather than generic.",
+      "linked_phd_programs": []
+    },
+    {
+      "rank": 32,
+      "supervisor_id": "https://openalex.org/A5032309114",
+      "name": "Yipeng Hu",
+      "institution": "University College London",
+      "country": "GB",
+      "contact_email": null,
+      "research_focus": [
+        "Medicine",
+        "Computer science",
+        "Artificial intelligence",
+        "Computer vision",
+        "Pattern recognition (psychology)"
+      ],
+      "area": "medical imaging",
+      "tier": "reach",
+      "scores": {
+        "overall": 0.5688,
+        "relevance": 0.4472,
+        "seniority": 0.9222,
+        "evidence": 1.0,
+        "recent": 0.2,
+        "feedback_prior": 0.0,
+        "institution_prior": 0.0,
+        "area_prior": 0.0,
+        "country": "GB"
+      },
+      "evidence": [
+        {
+          "kind": "paper",
+          "title": "NiftyNet: a deep-learning platform for medical imaging",
+          "url": "https://doi.org/10.1016/j.cmpb.2018.01.025",
+          "year": 2018,
+          "match_reason": "Matches medical imaging through title/concept overlap and appears in a target-country authorship."
+        }
+      ],
+      "why_match": "Yipeng Hu's paper 'NiftyNet: a deep-learning platform for medical imaging' aligns with your focus on medical imaging; it connects well to your background in medical imaging. This makes the outreach specific rather than generic.",
+      "linked_phd_programs": []
+    },
+    {
+      "rank": 33,
+      "supervisor_id": "https://openalex.org/A5042982766",
+      "name": "Bram van Ginneken",
+      "institution": "Radboud University Medical Center",
+      "country": "NL",
+      "contact_email": null,
+      "research_focus": [
+        "Medicine",
+        "Computer science",
+        "Artificial intelligence",
+        "Radiology",
+        "Internal medicine"
+      ],
+      "area": "medical imaging",
+      "tier": "reach",
+      "scores": {
+        "overall": 0.5685,
+        "relevance": 0.3015,
+        "seniority": 1.0,
+        "evidence": 1.0,
+        "recent": 0.6,
+        "feedback_prior": 0.0,
+        "institution_prior": 0.0,
+        "area_prior": 0.0,
+        "country": "NL"
+      },
+      "evidence": [
+        {
+          "kind": "paper",
+          "title": "A survey on deep learning in medical image analysis",
+          "url": "https://doi.org/10.1016/j.media.2017.07.005",
+          "year": 2017,
+          "match_reason": "Matches medical imaging through title/concept overlap and appears in a target-country authorship."
+        },
+        {
+          "kind": "paper",
+          "title": "Guest Editorial Deep Learning in Medical Imaging: Overview and Future Promise of an Exciting New Technique",
+          "url": "https://doi.org/10.1109/tmi.2016.2553401",
+          "year": 2016,
+          "match_reason": "Matches medical imaging through title/concept overlap and appears in a target-country authorship."
+        },
+        {
+          "kind": "paper",
+          "title": "The Medical Segmentation Decathlon",
+          "url": "https://doi.org/10.1038/s41467-022-30695-9",
+          "year": 2022,
+          "match_reason": "Matches medical imaging through title/concept overlap and appears in a target-country authorship."
+        }
+      ],
+      "why_match": "Bram van Ginneken's paper 'A survey on deep learning in medical image analysis' aligns with your focus on medical imaging; it connects well to your background in medical imaging. This makes the outreach specific rather than generic.",
+      "linked_phd_programs": []
+    },
+    {
+      "rank": 34,
+      "supervisor_id": "https://openalex.org/A5086984299",
+      "name": "Jonathan M. Goodman",
+      "institution": "University of Cambridge",
+      "country": "GB",
+      "contact_email": null,
+      "research_focus": [
+        "Chemistry",
+        "Catalysis",
+        "Computer science",
+        "Computational chemistry",
+        "Organic chemistry"
+      ],
+      "area": "representation learning",
+      "tier": "reach",
+      "scores": {
+        "overall": 0.5671,
+        "relevance": 0.3162,
+        "seniority": 0.9739,
+        "evidence": 1.0,
+        "recent": 0.6,
+        "feedback_prior": 0.0,
+        "institution_prior": 0.0,
+        "area_prior": 0.0,
+        "country": "GB"
+      },
+      "evidence": [
+        {
+          "kind": "paper",
+          "title": "A review of molecular representation in the age of machine learning",
+          "url": "https://doi.org/10.1002/wcms.1603",
+          "year": 2022,
+          "match_reason": "Matches representation learning through title/concept overlap and appears in a target-country authorship."
+        }
+      ],
+      "why_match": "Jonathan M. Goodman's paper 'A review of molecular representation in the age of machine learning' aligns with your focus on representation learning; it connects well to your background in machine. This makes the outreach specific rather than generic.",
+      "linked_phd_programs": []
+    },
+    {
+      "rank": 35,
+      "supervisor_id": "https://openalex.org/A5073157306",
+      "name": "Francesco Locatello",
+      "institution": "Max Planck Institute for Intelligent Systems",
+      "country": "DE",
+      "contact_email": null,
+      "research_focus": [
+        "Computer science",
+        "Artificial intelligence",
+        "Machine learning",
+        "Mathematics",
+        "Physics"
+      ],
+      "area": "representation learning",
+      "tier": "reach",
+      "scores": {
+        "overall": 0.5654,
+        "relevance": 0.4082,
+        "seniority": 0.871,
+        "evidence": 1.0,
+        "recent": 0.5,
+        "feedback_prior": 0.0,
+        "institution_prior": 0.0,
+        "area_prior": 0.0,
+        "country": "DE"
+      },
+      "evidence": [
+        {
+          "kind": "paper",
+          "title": "Toward Causal Representation Learning",
+          "url": "https://doi.org/10.1109/jproc.2021.3058954",
+          "year": 2021,
+          "match_reason": "Matches representation learning through title/concept overlap and appears in a target-country authorship."
+        }
+      ],
+      "why_match": "Francesco Locatello's paper 'Toward Causal Representation Learning' aligns with your focus on representation learning; it connects well to your background in representation learning. This makes the outreach specific rather than generic.",
+      "linked_phd_programs": []
+    },
+    {
+      "rank": 36,
+      "supervisor_id": "https://openalex.org/A5001452511",
+      "name": "Hugo J.W.L. Aerts",
+      "institution": "Maastricht University",
+      "country": "NL",
+      "contact_email": null,
+      "research_focus": [
+        "Medicine",
+        "Computer science",
+        "Internal medicine",
+        "Artificial intelligence",
+        "Radiology"
+      ],
+      "area": "medical imaging",
+      "tier": "reach",
+      "scores": {
+        "overall": 0.564,
+        "relevance": 0.3333,
+        "seniority": 1.0,
+        "evidence": 1.0,
+        "recent": 0.4,
+        "feedback_prior": 0.0,
+        "institution_prior": 0.0,
+        "area_prior": 0.0,
+        "country": "NL"
+      },
+      "evidence": [
+        {
+          "kind": "paper",
+          "title": "Radiomics: Extracting more information from medical images using advanced feature analysis",
+          "url": "https://doi.org/10.1016/j.ejca.2011.11.036",
+          "year": 2012,
+          "match_reason": "Matches medical imaging through title/concept overlap and appears in a target-country authorship."
+        },
+        {
+          "kind": "paper",
+          "title": "The Image Biomarker Standardization Initiative: Standardized Quantitative Radiomics for High-Throughput Image-based Phenotyping",
+          "url": "https://doi.org/10.1148/radiol.2020191145",
+          "year": 2020,
+          "match_reason": "Matches medical imaging through title/concept overlap and appears in a target-country authorship."
+        },
+        {
+          "kind": "paper",
+          "title": "Deep Learning Predicts Lung Cancer Treatment Response from Serial Medical Imaging",
+          "url": "https://doi.org/10.1158/1078-0432.ccr-18-2495",
+          "year": 2019,
+          "match_reason": "Matches medical imaging through title/concept overlap and appears in a target-country authorship."
+        }
+      ],
+      "why_match": "Hugo J.W.L. Aerts's paper 'Radiomics: Extracting more information from medical images using advanced feature analysis' aligns with your focus on medical imaging; it connects well to your background in medical imaging. This makes the outreach specific rather than generic.",
+      "linked_phd_programs": []
+    },
+    {
+      "rank": 37,
+      "supervisor_id": "https://openalex.org/A5024905226",
+      "name": "George Loizou",
+      "institution": "Birkbeck, University of London",
+      "country": "GB",
+      "contact_email": null,
+      "research_focus": [
+        "Mathematics",
+        "Computer science",
+        "Biology",
+        "Artificial intelligence",
+        "Medicine"
+      ],
+      "area": "computer vision",
+      "tier": "reach",
+      "scores": {
+        "overall": 0.5639,
+        "relevance": 0.5,
+        "seniority": 0.892,
+        "evidence": 1.0,
+        "recent": 0.0,
+        "feedback_prior": 0.0,
+        "institution_prior": 0.0,
+        "area_prior": 0.0,
+        "country": "GB"
+      },
+      "evidence": [
+        {
+          "kind": "paper",
+          "title": "Computer vision and pattern recognition",
+          "url": "https://doi.org/10.1080/00207160701303912",
+          "year": 2007,
+          "match_reason": "Matches computer vision through title/concept overlap and appears in a target-country authorship."
+        }
+      ],
+      "why_match": "George Loizou's paper 'Computer vision and pattern recognition' aligns with your focus on computer vision; it connects well to your background in computer vision. This makes the outreach specific rather than generic.",
+      "linked_phd_programs": []
+    },
+    {
+      "rank": 38,
+      "supervisor_id": "https://openalex.org/A5011472731",
+      "name": "T. Whyntie",
+      "institution": "University College London",
+      "country": "GB",
+      "contact_email": null,
+      "research_focus": [
+        "Physics",
+        "Particle physics",
+        "Large Hadron Collider",
+        "Nuclear physics",
+        "Computer science"
+      ],
+      "area": "medical imaging",
+      "tier": "reach",
+      "scores": {
+        "overall": 0.5639,
+        "relevance": 0.4472,
+        "seniority": 0.9034,
+        "evidence": 1.0,
+        "recent": 0.2,
+        "feedback_prior": 0.0,
+        "institution_prior": 0.0,
+        "area_prior": 0.0,
+        "country": "GB"
+      },
+      "evidence": [
+        {
+          "kind": "paper",
+          "title": "NiftyNet: a deep-learning platform for medical imaging",
+          "url": "https://doi.org/10.1016/j.cmpb.2018.01.025",
+          "year": 2018,
+          "match_reason": "Matches medical imaging through title/concept overlap and appears in a target-country authorship."
+        }
+      ],
+      "why_match": "T. Whyntie's paper 'NiftyNet: a deep-learning platform for medical imaging' aligns with your focus on medical imaging; it connects well to your background in medical imaging. This makes the outreach specific rather than generic.",
+      "linked_phd_programs": []
+    },
+    {
+      "rank": 39,
+      "supervisor_id": "https://openalex.org/A5064747056",
+      "name": "Dorit Merhof",
+      "institution": "Fraunhofer Institute for Digital Medicine",
+      "country": "DE",
+      "contact_email": null,
+      "research_focus": [
+        "Medicine",
+        "Computer science",
+        "Artificial intelligence",
+        "Computer vision",
+        "Pattern recognition (psychology)"
+      ],
+      "area": "medical imaging",
+      "tier": "reach",
+      "scores": {
+        "overall": 0.5639,
+        "relevance": 0.2887,
+        "seniority": 1.0,
+        "evidence": 1.0,
+        "recent": 0.6,
+        "feedback_prior": 0.0,
+        "institution_prior": 0.0,
+        "area_prior": 0.0,
+        "country": "DE"
+      },
+      "evidence": [
+        {
+          "kind": "paper",
+          "title": "The Medical Segmentation Decathlon",
+          "url": "https://doi.org/10.1038/s41467-022-30695-9",
+          "year": 2022,
+          "match_reason": "Matches medical imaging through title/concept overlap and appears in a target-country authorship."
+        }
+      ],
+      "why_match": "Dorit Merhof's paper 'The Medical Segmentation Decathlon' aligns with your focus on medical imaging; it connects well to your background in medical imaging. This makes the outreach specific rather than generic.",
+      "linked_phd_programs": []
+    },
+    {
+      "rank": 40,
+      "supervisor_id": "https://openalex.org/A5045245219",
+      "name": "Sandeep Singh Sengar",
+      "institution": "Cardiff Metropolitan University",
+      "country": "GB",
+      "contact_email": null,
+      "research_focus": [
+        "Computer science",
+        "Computer vision",
+        "Artificial intelligence",
+        "Pattern recognition (psychology)",
+        "Psychology"
+      ],
+      "area": "computer vision",
+      "tier": "reach",
+      "scores": {
+        "overall": 0.563,
+        "relevance": 0.5303,
+        "seniority": 0.6983,
+        "evidence": 0.8754,
+        "recent": 0.7,
+        "feedback_prior": 0.0,
+        "institution_prior": 0.0,
+        "area_prior": 0.0,
+        "country": "GB"
+      },
+      "evidence": [
+        {
+          "kind": "paper",
+          "title": "Computer Vision Based Automatic Margin Computation Model for Digital Document Images",
+          "url": "https://doi.org/10.1007/s42979-023-01693-5",
+          "year": 2023,
+          "match_reason": "Matches computer vision through title/concept overlap and appears in a target-country authorship."
+        }
+      ],
+      "why_match": "Sandeep Singh Sengar's paper 'Computer Vision Based Automatic Margin Computation Model for Digital Document Images' aligns with your focus on computer vision; it connects well to your background in document. This makes the outreach specific rather than generic.",
+      "linked_phd_programs": []
+    },
+    {
+      "rank": 41,
+      "supervisor_id": "https://openalex.org/A5009857138",
+      "name": "Martin J. Willemink",
+      "institution": "University College London",
+      "country": "GB",
+      "contact_email": null,
+      "research_focus": [
+        "Medicine",
+        "Nuclear medicine",
+        "Internal medicine",
+        "Computed tomography",
+        "Radiology"
+      ],
+      "area": "medical imaging",
+      "tier": "reach",
+      "scores": {
+        "overall": 0.563,
+        "relevance": 0.4472,
+        "seniority": 0.8384,
+        "evidence": 1.0,
+        "recent": 0.4,
+        "feedback_prior": 0.0,
+        "institution_prior": 0.0,
+        "area_prior": 0.0,
+        "country": "GB"
+      },
+      "evidence": [
+        {
+          "kind": "paper",
+          "title": "Preparing Medical Imaging Data for Machine Learning",
+          "url": "https://doi.org/10.1148/radiol.2020192224",
+          "year": 2020,
+          "match_reason": "Matches medical imaging through title/concept overlap and appears in a target-country authorship."
+        }
+      ],
+      "why_match": "Martin J. Willemink's paper 'Preparing Medical Imaging Data for Machine Learning' aligns with your focus on medical imaging; it connects well to your background in machine. This makes the outreach specific rather than generic.",
+      "linked_phd_programs": []
+    },
+    {
+      "rank": 42,
+      "supervisor_id": "https://openalex.org/A5001083475",
+      "name": "Kawal Rhode",
+      "institution": "King's College London",
+      "country": "GB",
+      "contact_email": null,
+      "research_focus": [
+        "Medicine",
+        "Computer science",
+        "Cardiology",
+        "Artificial intelligence",
+        "Radiology"
+      ],
+      "area": "medical imaging",
+      "tier": "reach",
+      "scores": {
+        "overall": 0.5626,
+        "relevance": 0.2887,
+        "seniority": 0.9948,
+        "evidence": 1.0,
+        "recent": 0.6,
+        "feedback_prior": 0.0,
+        "institution_prior": 0.0,
+        "area_prior": 0.0,
+        "country": "GB"
+      },
+      "evidence": [
+        {
+          "kind": "paper",
+          "title": "The Medical Segmentation Decathlon",
+          "url": "https://doi.org/10.1038/s41467-022-30695-9",
+          "year": 2022,
+          "match_reason": "Matches medical imaging through title/concept overlap and appears in a target-country authorship."
+        }
+      ],
+      "why_match": "Kawal Rhode's paper 'The Medical Segmentation Decathlon' aligns with your focus on medical imaging; it connects well to your background in medical imaging. This makes the outreach specific rather than generic.",
+      "linked_phd_programs": []
+    },
+    {
+      "rank": 43,
+      "supervisor_id": "https://openalex.org/A5029722566",
+      "name": "Guotai Wang",
+      "institution": "Wellcome / EPSRC Centre for Interventional and Surgical Sciences",
+      "country": "GB",
+      "contact_email": null,
+      "research_focus": [
+        "Computer science",
+        "Segmentation",
+        "Artificial intelligence",
+        "Pattern recognition (psychology)",
+        "Computer vision"
+      ],
+      "area": "medical imaging",
+      "tier": "reach",
+      "scores": {
+        "overall": 0.5621,
+        "relevance": 0.4472,
+        "seniority": 0.8966,
+        "evidence": 1.0,
+        "recent": 0.2,
+        "feedback_prior": 0.0,
+        "institution_prior": 0.0,
+        "area_prior": 0.0,
+        "country": "GB"
+      },
+      "evidence": [
+        {
+          "kind": "paper",
+          "title": "NiftyNet: a deep-learning platform for medical imaging",
+          "url": "https://doi.org/10.1016/j.cmpb.2018.01.025",
+          "year": 2018,
+          "match_reason": "Matches medical imaging through title/concept overlap and appears in a target-country authorship."
+        }
+      ],
+      "why_match": "Guotai Wang's paper 'NiftyNet: a deep-learning platform for medical imaging' aligns with your focus on medical imaging; it connects well to your background in medical imaging. This makes the outreach specific rather than generic.",
+      "linked_phd_programs": []
+    },
+    {
+      "rank": 44,
+      "supervisor_id": "https://openalex.org/A5075067956",
+      "name": "Annette Kopp‐Schneider",
+      "institution": "German Cancer Research Center",
+      "country": "DE",
+      "contact_email": null,
+      "research_focus": [
+        "Medicine",
+        "Biology",
+        "Computer science",
+        "Internal medicine",
+        "Cancer"
+      ],
+      "area": "medical imaging",
+      "tier": "reach",
+      "scores": {
+        "overall": 0.5612,
+        "relevance": 0.2887,
+        "seniority": 0.9896,
+        "evidence": 1.0,
+        "recent": 0.6,
+        "feedback_prior": 0.0,
+        "institution_prior": 0.0,
+        "area_prior": 0.0,
+        "country": "DE"
+      },
+      "evidence": [
+        {
+          "kind": "paper",
+          "title": "The Medical Segmentation Decathlon",
+          "url": "https://doi.org/10.1038/s41467-022-30695-9",
+          "year": 2022,
+          "match_reason": "Matches medical imaging through title/concept overlap and appears in a target-country authorship."
+        }
+      ],
+      "why_match": "Annette Kopp‐Schneider's paper 'The Medical Segmentation Decathlon' aligns with your focus on medical imaging; it connects well to your background in medical imaging. This makes the outreach specific rather than generic.",
+      "linked_phd_programs": []
+    },
+    {
+      "rank": 45,
+      "supervisor_id": "https://openalex.org/A5066703217",
+      "name": "Dean C. Barratt",
+      "institution": "Wellcome / EPSRC Centre for Interventional and Surgical Sciences",
+      "country": "GB",
+      "contact_email": null,
+      "research_focus": [
+        "Medicine",
+        "Computer science",
+        "Artificial intelligence",
+        "Computer vision",
+        "Radiology"
+      ],
+      "area": "medical imaging",
+      "tier": "reach",
+      "scores": {
+        "overall": 0.5609,
+        "relevance": 0.4472,
+        "seniority": 0.892,
+        "evidence": 1.0,
+        "recent": 0.2,
+        "feedback_prior": 0.0,
+        "institution_prior": 0.0,
+        "area_prior": 0.0,
+        "country": "GB"
+      },
+      "evidence": [
+        {
+          "kind": "paper",
+          "title": "NiftyNet: a deep-learning platform for medical imaging",
+          "url": "https://doi.org/10.1016/j.cmpb.2018.01.025",
+          "year": 2018,
+          "match_reason": "Matches medical imaging through title/concept overlap and appears in a target-country authorship."
+        }
+      ],
+      "why_match": "Dean C. Barratt's paper 'NiftyNet: a deep-learning platform for medical imaging' aligns with your focus on medical imaging; it connects well to your background in medical imaging. This makes the outreach specific rather than generic.",
+      "linked_phd_programs": []
+    },
+    {
+      "rank": 46,
+      "supervisor_id": "https://openalex.org/A5021850789",
+      "name": "Hans‐Ulrich Kauczor",
+      "institution": "Heidelberg University",
+      "country": "DE",
+      "contact_email": null,
+      "research_focus": [
+        "Medicine",
+        "Internal medicine",
+        "Magnetic resonance imaging",
+        "Radiology",
+        "Nuclear medicine"
+      ],
+      "area": "medical imaging",
+      "tier": "reach",
+      "scores": {
+        "overall": 0.559,
+        "relevance": 0.4082,
+        "seniority": 1.0,
+        "evidence": 1.0,
+        "recent": 0.0,
+        "feedback_prior": 0.0,
+        "institution_prior": 0.0,
+        "area_prior": 0.0,
+        "country": "DE"
+      },
+      "evidence": [
+        {
+          "kind": "paper",
+          "title": "3D printing based on imaging data: review of medical applications",
+          "url": "https://doi.org/10.1007/s11548-010-0476-x",
+          "year": 2010,
+          "match_reason": "Matches medical imaging through title/concept overlap and appears in a target-country authorship."
+        }
+      ],
+      "why_match": "Hans‐Ulrich Kauczor's paper '3D printing based on imaging data: review of medical applications' aligns with your focus on medical imaging; it connects well to your background in medical imaging. This makes the outreach specific rather than generic.",
+      "linked_phd_programs": []
+    },
+    {
+      "rank": 47,
+      "supervisor_id": "https://openalex.org/A5108765941",
+      "name": "Frederik L. Giesel",
+      "institution": "German Cancer Research Center",
+      "country": "DE",
+      "contact_email": null,
+      "research_focus": [
+        "Medicine",
+        "Nuclear medicine",
+        "Radiology",
+        "Cancer",
+        "Internal medicine"
+      ],
+      "area": "medical imaging",
+      "tier": "reach",
+      "scores": {
+        "overall": 0.559,
+        "relevance": 0.4082,
+        "seniority": 1.0,
+        "evidence": 1.0,
+        "recent": 0.0,
+        "feedback_prior": 0.0,
+        "institution_prior": 0.0,
+        "area_prior": 0.0,
+        "country": "DE"
+      },
+      "evidence": [
+        {
+          "kind": "paper",
+          "title": "3D printing based on imaging data: review of medical applications",
+          "url": "https://doi.org/10.1007/s11548-010-0476-x",
+          "year": 2010,
+          "match_reason": "Matches medical imaging through title/concept overlap and appears in a target-country authorship."
+        }
+      ],
+      "why_match": "Frederik L. Giesel's paper '3D printing based on imaging data: review of medical applications' aligns with your focus on medical imaging; it connects well to your background in medical imaging. This makes the outreach specific rather than generic.",
+      "linked_phd_programs": []
+    },
+    {
+      "rank": 48,
+      "supervisor_id": "https://openalex.org/A5043115715",
+      "name": "Carlo Di Mario",
+      "institution": "Royal Brompton Hospital",
+      "country": "GB",
+      "contact_email": null,
+      "research_focus": [
+        "Medicine",
+        "Cardiology",
+        "Myocardial infarction",
+        "Internal medicine",
+        "Radiology"
+      ],
+      "area": "medical imaging",
+      "tier": "reach",
+      "scores": {
+        "overall": 0.5563,
+        "relevance": 0.4009,
+        "seniority": 1.0,
+        "evidence": 1.0,
+        "recent": 0.0,
+        "feedback_prior": 0.0,
+        "institution_prior": 0.0,
+        "area_prior": 0.0,
+        "country": "GB"
+      },
+      "evidence": [
+        {
+          "kind": "paper",
+          "title": "Consensus Standards for Acquisition, Measurement, and Reporting of Intravascular Optical Coherence Tomography Studies",
+          "url": "https://doi.org/10.1016/j.jacc.2011.09.079",
+          "year": 2012,
+          "match_reason": "Matches medical imaging through title/concept overlap and appears in a target-country authorship."
+        },
+        {
+          "kind": "paper",
+          "title": "The appropriate and justified use of medical radiation in cardiovascular imaging: a position document of the ESC Associations of Cardiovascular Imaging, Percutaneous Cardiovascular Interventions and Electrophysiology",
+          "url": "https://doi.org/10.1093/eurheartj/eht394",
+          "year": 2014,
+          "match_reason": "Matches medical imaging through title/concept overlap and appears in a target-country authorship."
+        }
+      ],
+      "why_match": "Carlo Di Mario's paper 'Consensus Standards for Acquisition, Measurement, and Reporting of Intravascular Optical Coherence Tomography Studies' aligns with your focus on medical imaging; it connects well to your background in medical imaging. This makes the outreach specific rather than generic.",
+      "linked_phd_programs": []
+    },
+    {
+      "rank": 49,
+      "supervisor_id": "https://openalex.org/A5087261864",
+      "name": "Sven Plein",
+      "institution": "University of Leeds",
+      "country": "GB",
+      "contact_email": null,
+      "research_focus": [
+        "Medicine",
+        "Cardiology",
+        "Internal medicine",
+        "Magnetic resonance imaging",
+        "Radiology"
+      ],
+      "area": "medical imaging",
+      "tier": "reach",
+      "scores": {
+        "overall": 0.5563,
+        "relevance": 0.4009,
+        "seniority": 1.0,
+        "evidence": 1.0,
+        "recent": 0.0,
+        "feedback_prior": 0.0,
+        "institution_prior": 0.0,
+        "area_prior": 0.0,
+        "country": "GB"
+      },
+      "evidence": [
+        {
+          "kind": "paper",
+          "title": "The appropriate and justified use of medical radiation in cardiovascular imaging: a position document of the ESC Associations of Cardiovascular Imaging, Percutaneous Cardiovascular Interventions and Electrophysiology",
+          "url": "https://doi.org/10.1093/eurheartj/eht394",
+          "year": 2014,
+          "match_reason": "Matches medical imaging through title/concept overlap and appears in a target-country authorship."
+        }
+      ],
+      "why_match": "Sven Plein's paper 'The appropriate and justified use of medical radiation in cardiovascular imaging: a position document of the ESC Associations of Cardiovascular Imaging, Percutaneous Cardiovascular Interventions and Electrophysiology' aligns with your focus on medical imaging; it connects well to your background in document. This makes the outreach specific rather than generic.",
+      "linked_phd_programs": []
+    },
+    {
+      "rank": 50,
+      "supervisor_id": "https://openalex.org/A5013513157",
+      "name": "André Dekker",
+      "institution": "Maastro Clinic",
+      "country": "NL",
+      "contact_email": null,
+      "research_focus": [
+        "Medicine",
+        "Computer science",
+        "Artificial intelligence",
+        "Internal medicine",
+        "Radiology"
+      ],
+      "area": "medical imaging",
+      "tier": "reach",
+      "scores": {
+        "overall": 0.5561,
+        "relevance": 0.378,
+        "seniority": 1.0,
+        "evidence": 1.0,
+        "recent": 0.1,
+        "feedback_prior": 0.0,
+        "institution_prior": 0.0,
+        "area_prior": 0.0,
+        "country": "NL"
+      },
+      "evidence": [
+        {
+          "kind": "paper",
+          "title": "Radiomics: Extracting more information from medical images using advanced feature analysis",
+          "url": "https://doi.org/10.1016/j.ejca.2011.11.036",
+          "year": 2012,
+          "match_reason": "Matches medical imaging through title/concept overlap and appears in a target-country authorship."
+        },
+        {
+          "kind": "paper",
+          "title": "Radiomics: the bridge between medical imaging and personalized medicine",
+          "url": "https://doi.org/10.1038/nrclinonc.2017.141",
+          "year": 2017,
+          "match_reason": "Matches medical imaging through title/concept overlap and appears in a target-country authorship."
+        }
+      ],
+      "why_match": "André Dekker's paper 'Radiomics: Extracting more information from medical images using advanced feature analysis' aligns with your focus on medical imaging; it connects well to your background in medical imaging. This makes the outreach specific rather than generic.",
+      "linked_phd_programs": []
+    },
+    {
+      "rank": 51,
+      "supervisor_id": "https://openalex.org/A5022566497",
+      "name": "Felix M. Mottaghy",
+      "institution": "Maastricht University Medical Centre",
+      "country": "NL",
+      "contact_email": null,
+      "research_focus": [
+        "Medicine",
+        "Nuclear medicine",
+        "Internal medicine",
+        "Radiology",
+        "Biology"
+      ],
+      "area": "medical imaging",
+      "tier": "reach",
+      "scores": {
+        "overall": 0.5561,
+        "relevance": 0.378,
+        "seniority": 1.0,
+        "evidence": 1.0,
+        "recent": 0.1,
+        "feedback_prior": 0.0,
+        "institution_prior": 0.0,
+        "area_prior": 0.0,
+        "country": "NL"
+      },
+      "evidence": [
+        {
+          "kind": "paper",
+          "title": "Radiomics: the bridge between medical imaging and personalized medicine",
+          "url": "https://doi.org/10.1038/nrclinonc.2017.141",
+          "year": 2017,
+          "match_reason": "Matches medical imaging through title/concept overlap and appears in a target-country authorship."
+        }
+      ],
+      "why_match": "Felix M. Mottaghy's paper 'Radiomics: the bridge between medical imaging and personalized medicine' aligns with your focus on medical imaging; it connects well to your background in medical imaging. This makes the outreach specific rather than generic.",
+      "linked_phd_programs": []
+    },
+    {
+      "rank": 52,
+      "supervisor_id": "https://openalex.org/A5038435823",
+      "name": "Joachim E. Wildberger",
+      "institution": "Maastricht University Medical Centre",
+      "country": "NL",
+      "contact_email": null,
+      "research_focus": [
+        "Medicine",
+        "Cardiology",
+        "Internal medicine",
+        "Nuclear medicine",
+        "Radiology"
+      ],
+      "area": "medical imaging",
+      "tier": "reach",
+      "scores": {
+        "overall": 0.5561,
+        "relevance": 0.378,
+        "seniority": 1.0,
+        "evidence": 1.0,
+        "recent": 0.1,
+        "feedback_prior": 0.0,
+        "institution_prior": 0.0,
+        "area_prior": 0.0,
+        "country": "NL"
+      },
+      "evidence": [
+        {
+          "kind": "paper",
+          "title": "Radiomics: the bridge between medical imaging and personalized medicine",
+          "url": "https://doi.org/10.1038/nrclinonc.2017.141",
+          "year": 2017,
+          "match_reason": "Matches medical imaging through title/concept overlap and appears in a target-country authorship."
+        }
+      ],
+      "why_match": "Joachim E. Wildberger's paper 'Radiomics: the bridge between medical imaging and personalized medicine' aligns with your focus on medical imaging; it connects well to your background in medical imaging. This makes the outreach specific rather than generic.",
+      "linked_phd_programs": []
+    },
+    {
+      "rank": 53,
+      "supervisor_id": "https://openalex.org/A5057987192",
+      "name": "Wouter van Elmpt",
+      "institution": "Maastro Clinic",
+      "country": "NL",
+      "contact_email": null,
+      "research_focus": [
+        "Medicine",
+        "Radiation therapy",
+        "Nuclear medicine",
+        "Radiology",
+        "Internal medicine"
+      ],
+      "area": "medical imaging",
+      "tier": "reach",
+      "scores": {
+        "overall": 0.5548,
+        "relevance": 0.378,
+        "seniority": 0.9952,
+        "evidence": 1.0,
+        "recent": 0.1,
+        "feedback_prior": 0.0,
+        "institution_prior": 0.0,
+        "area_prior": 0.0,
+        "country": "NL"
+      },
+      "evidence": [
+        {
+          "kind": "paper",
+          "title": "Radiomics: the bridge between medical imaging and personalized medicine",
+          "url": "https://doi.org/10.1038/nrclinonc.2017.141",
+          "year": 2017,
+          "match_reason": "Matches medical imaging through title/concept overlap and appears in a target-country authorship."
+        }
+      ],
+      "why_match": "Wouter van Elmpt's paper 'Radiomics: the bridge between medical imaging and personalized medicine' aligns with your focus on medical imaging; it connects well to your background in medical imaging. This makes the outreach specific rather than generic.",
+      "linked_phd_programs": []
+    },
+    {
+      "rank": 54,
+      "supervisor_id": "https://openalex.org/A5010957359",
+      "name": "Hugh Harvey",
+      "institution": "University College London",
+      "country": "GB",
+      "contact_email": null,
+      "research_focus": [
+        "Medicine",
+        "Computer science",
+        "Artificial intelligence",
+        "Pathology",
+        "Internal medicine"
+      ],
+      "area": "medical imaging",
+      "tier": "reach",
+      "scores": {
+        "overall": 0.5535,
+        "relevance": 0.4472,
+        "seniority": 0.802,
+        "evidence": 1.0,
+        "recent": 0.4,
+        "feedback_prior": 0.0,
+        "institution_prior": 0.0,
+        "area_prior": 0.0,
+        "country": "GB"
+      },
+      "evidence": [
+        {
+          "kind": "paper",
+          "title": "Preparing Medical Imaging Data for Machine Learning",
+          "url": "https://doi.org/10.1148/radiol.2020192224",
+          "year": 2020,
+          "match_reason": "Matches medical imaging through title/concept overlap and appears in a target-country authorship."
+        }
+      ],
+      "why_match": "Hugh Harvey's paper 'Preparing Medical Imaging Data for Machine Learning' aligns with your focus on medical imaging; it connects well to your background in machine. This makes the outreach specific rather than generic.",
+      "linked_phd_programs": []
+    },
+    {
+      "rank": 55,
+      "supervisor_id": "https://openalex.org/A5029186201",
+      "name": "Yarin Gal",
+      "institution": "University of Cambridge",
+      "country": "GB",
+      "contact_email": null,
+      "research_focus": [
+        "Physics",
+        "Computer science",
+        "Artificial intelligence",
+        "Machine learning",
+        "Mathematics"
+      ],
+      "area": "computer vision",
+      "tier": "reach",
+      "scores": {
+        "overall": 0.5505,
+        "relevance": 0.378,
+        "seniority": 0.9787,
+        "evidence": 1.0,
+        "recent": 0.1,
+        "feedback_prior": 0.0,
+        "institution_prior": 0.0,
+        "area_prior": 0.0,
+        "country": "GB"
+      },
+      "evidence": [
+        {
+          "kind": "paper",
+          "title": "What Uncertainties Do We Need in Bayesian Deep Learning for Computer Vision?",
+          "url": "https://doi.org/10.48550/arxiv.1703.04977",
+          "year": 2017,
+          "match_reason": "Matches computer vision through title/concept overlap and appears in a target-country authorship."
+        }
+      ],
+      "why_match": "Yarin Gal's paper 'What Uncertainties Do We Need in Bayesian Deep Learning for Computer Vision?' aligns with your focus on computer vision; it connects well to your background in computer vision. This makes the outreach specific rather than generic.",
+      "linked_phd_programs": []
+    },
+    {
+      "rank": 56,
+      "supervisor_id": "https://openalex.org/A5075660642",
+      "name": "Tao Cheng",
+      "institution": "University College London",
+      "country": "GB",
+      "contact_email": null,
+      "research_focus": [
+        "Computer science",
+        "Mathematics",
+        "Artificial intelligence",
+        "Geography",
+        "Engineering"
+      ],
+      "area": "computer vision",
+      "tier": "reach",
+      "scores": {
+        "overall": 0.5498,
+        "relevance": 0.3162,
+        "seniority": 1.0,
+        "evidence": 1.0,
+        "recent": 0.3,
+        "feedback_prior": 0.0,
+        "institution_prior": 0.0,
+        "area_prior": 0.0,
+        "country": "GB"
+      },
+      "evidence": [
+        {
+          "kind": "paper",
+          "title": "Understanding cities with machine eyes: A review of deep computer vision in urban analytics",
+          "url": "https://doi.org/10.1016/j.cities.2019.102481",
+          "year": 2019,
+          "match_reason": "Matches computer vision through title/concept overlap and appears in a target-country authorship."
+        }
+      ],
+      "why_match": "Tao Cheng's paper 'Understanding cities with machine eyes: A review of deep computer vision in urban analytics' aligns with your focus on computer vision; it connects well to your background in machine. This makes the outreach specific rather than generic.",
+      "linked_phd_programs": []
+    },
+    {
+      "rank": 57,
+      "supervisor_id": "https://openalex.org/A5052901925",
+      "name": "Stefan Klein",
+      "institution": "University Medical Center Utrecht",
+      "country": "NL",
+      "contact_email": null,
+      "research_focus": [
+        "Medicine",
+        "Computer science",
+        "Artificial intelligence",
+        "Computer vision",
+        "Radiology"
+      ],
+      "area": "medical imaging",
+      "tier": "reach",
+      "scores": {
+        "overall": 0.5485,
+        "relevance": 0.2236,
+        "seniority": 1.0,
+        "evidence": 1.0,
+        "recent": 0.7,
+        "feedback_prior": 0.0,
+        "institution_prior": 0.0,
+        "area_prior": 0.0,
+        "country": "NL"
+      },
+      "evidence": [
+        {
+          "kind": "paper",
+          "title": "elastix: A Toolbox for Intensity-Based Medical Image Registration",
+          "url": "https://doi.org/10.1109/tmi.2009.2035616",
+          "year": 2009,
+          "match_reason": "Matches medical imaging through title/concept overlap and appears in a target-country authorship."
+        },
+        {
+          "kind": "paper",
+          "title": "SimpleElastix: A User-Friendly, Multi-lingual Library for Medical Image Registration",
+          "url": "https://doi.org/10.1109/cvprw.2016.78",
+          "year": 2016,
+          "match_reason": "Matches medical imaging through title/concept overlap and appears in a target-country authorship."
+        },
+        {
+          "kind": "paper",
+          "title": "itk-elastix: Medical image registration in Python",
+          "url": "https://doi.org/10.25080/gerudo-f2bc6f59-00d",
+          "year": 2023,
+          "match_reason": "Matches medical imaging through title/concept overlap and appears in a target-country authorship."
+        }
+      ],
+      "why_match": "Stefan Klein's paper 'elastix: A Toolbox for Intensity-Based Medical Image Registration' aligns with your focus on medical imaging; it connects well to your background in medical imaging. This makes the outreach specific rather than generic.",
+      "linked_phd_programs": []
+    },
+    {
+      "rank": 58,
+      "supervisor_id": "https://openalex.org/A5046605531",
+      "name": "Jungong Han",
+      "institution": "Technolution (Netherlands)",
+      "country": "NL",
+      "contact_email": null,
+      "research_focus": [
+        "Computer science",
+        "Artificial intelligence",
+        "Computer vision",
+        "Pattern recognition (psychology)",
+        "Mathematics"
+      ],
+      "area": "computer vision",
+      "tier": "reach",
+      "scores": {
+        "overall": 0.5481,
+        "relevance": 0.378,
+        "seniority": 1.0,
+        "evidence": 1.0,
+        "recent": 0.0,
+        "feedback_prior": 0.0,
+        "institution_prior": 0.0,
+        "area_prior": 0.0,
+        "country": "NL"
+      },
+      "evidence": [
+        {
+          "kind": "paper",
+          "title": "Enhanced Computer Vision With Microsoft Kinect Sensor: A Review",
+          "url": "https://doi.org/10.1109/tcyb.2013.2265378",
+          "year": 2013,
+          "match_reason": "Matches computer vision through title/concept overlap and appears in a target-country authorship."
+        }
+      ],
+      "why_match": "Jungong Han's paper 'Enhanced Computer Vision With Microsoft Kinect Sensor: A Review' aligns with your focus on computer vision; it connects well to your background in computer vision. This makes the outreach specific rather than generic.",
+      "linked_phd_programs": []
+    },
+    {
+      "rank": 59,
+      "supervisor_id": "https://openalex.org/A5075880303",
+      "name": "Jingdong Wang",
+      "institution": "Microsoft Research (United Kingdom)",
+      "country": "GB",
+      "contact_email": null,
+      "research_focus": [
+        "Computer science",
+        "Artificial intelligence",
+        "Computer vision",
+        "Pattern recognition (psychology)",
+        "Mathematics"
+      ],
+      "area": "representation learning",
+      "tier": "reach",
+      "scores": {
+        "overall": 0.5479,
+        "relevance": 0.2887,
+        "seniority": 1.0,
+        "evidence": 1.0,
+        "recent": 0.4,
+        "feedback_prior": 0.0,
+        "institution_prior": 0.0,
+        "area_prior": 0.0,
+        "country": "GB"
+      },
+      "evidence": [
+        {
+          "kind": "paper",
+          "title": "Deep High-Resolution Representation Learning for Human Pose Estimation",
+          "url": "https://doi.org/10.1109/cvpr.2019.00584",
+          "year": 2019,
+          "match_reason": "Matches representation learning through title/concept overlap and appears in a target-country authorship."
+        },
+        {
+          "kind": "paper",
+          "title": "HigherHRNet: Scale-Aware Representation Learning for Bottom-Up Human Pose Estimation",
+          "url": "https://doi.org/10.1109/cvpr42600.2020.00543",
+          "year": 2020,
+          "match_reason": "Matches representation learning through title/concept overlap and appears in a target-country authorship."
+        }
+      ],
+      "why_match": "Jingdong Wang's paper 'Deep High-Resolution Representation Learning for Human Pose Estimation' aligns with your focus on representation learning; it connects well to your background in representation learning. This makes the outreach specific rather than generic.",
+      "linked_phd_programs": []
+    },
+    {
+      "rank": 60,
+      "supervisor_id": "https://openalex.org/A5069875065",
+      "name": "Anders Heyden",
+      "institution": "Faculty (United Kingdom)",
+      "country": "GB",
+      "contact_email": null,
+      "research_focus": [
+        "Mathematics",
+        "Computer science",
+        "Computer vision",
+        "Artificial intelligence",
+        "Geometry"
+      ],
+      "area": "computer vision",
+      "tier": "reach",
+      "scores": {
+        "overall": 0.5448,
+        "relevance": 0.4082,
+        "seniority": 0.9456,
+        "evidence": 1.0,
+        "recent": 0.0,
+        "feedback_prior": 0.0,
+        "institution_prior": 0.0,
+        "area_prior": 0.0,
+        "country": "GB"
+      },
+      "evidence": [
+        {
+          "kind": "paper",
+          "title": "Proceedings European Conference on Computer Vision 2002",
+          "url": "https://lup.lub.lu.se/record/936397",
+          "year": 2002,
+          "match_reason": "Matches computer vision through title/concept overlap and appears in a target-country authorship."
+        }
+      ],
+      "why_match": "Anders Heyden's paper 'Proceedings European Conference on Computer Vision 2002' aligns with your focus on computer vision; it connects well to your background in computer vision. This makes the outreach specific rather than generic.",
+      "linked_phd_programs": []
+    },
+    {
+      "rank": 61,
+      "supervisor_id": "https://openalex.org/A5111609957",
+      "name": "Ralph R. Martin",
+      "institution": "Cardiff University",
+      "country": "GB",
+      "contact_email": null,
+      "research_focus": [
+        "Mathematics",
+        "Computer science",
+        "Computer vision",
+        "Artificial intelligence",
+        "Algorithm"
+      ],
+      "area": "computer vision",
+      "tier": "reach",
+      "scores": {
+        "overall": 0.5398,
+        "relevance": 0.4472,
+        "seniority": 0.6879,
+        "evidence": 1.0,
+        "recent": 0.6,
+        "feedback_prior": 0.0,
+        "institution_prior": 0.0,
+        "area_prior": 0.0,
+        "country": "GB"
+      },
+      "evidence": [
+        {
+          "kind": "paper",
+          "title": "Attention mechanisms in computer vision: A survey",
+          "url": "https://doi.org/10.1007/s41095-022-0271-y",
+          "year": 2022,
+          "match_reason": "Matches computer vision through title/concept overlap and appears in a target-country authorship."
+        }
+      ],
+      "why_match": "Ralph R. Martin's paper 'Attention mechanisms in computer vision: A survey' aligns with your focus on computer vision; it connects well to your background in computer vision. This makes the outreach specific rather than generic.",
+      "linked_phd_programs": []
+    },
+    {
+      "rank": 62,
+      "supervisor_id": "https://openalex.org/A5060511349",
+      "name": "Andrea Vedaldi",
+      "institution": "University of Oxford",
+      "country": "GB",
+      "contact_email": null,
+      "research_focus": [
+        "Computer science",
+        "Artificial intelligence",
+        "Computer vision",
+        "Image (mathematics)",
+        "Pattern recognition (psychology)"
+      ],
+      "area": "representation learning",
+      "tier": "reach",
+      "scores": {
+        "overall": 0.5338,
+        "relevance": 0.3162,
+        "seniority": 1.0,
+        "evidence": 1.0,
+        "recent": 0.1,
+        "feedback_prior": 0.0,
+        "institution_prior": 0.0,
+        "area_prior": 0.0,
+        "country": "GB"
+      },
+      "evidence": [
+        {
+          "kind": "paper",
+          "title": "End-to-end representation learning for Correlation Filter based tracking",
+          "url": "https://ora.ox.ac.uk/objects/uuid:eeb997df-d953-48c5-8c72-529dd3f843d4",
+          "year": 2017,
+          "match_reason": "Matches representation learning through title/concept overlap and appears in a target-country authorship."
+        }
+      ],
+      "why_match": "Andrea Vedaldi's paper 'End-to-end representation learning for Correlation Filter based tracking' aligns with your focus on representation learning; it connects well to your background in representation learning. This makes the outreach specific rather than generic.",
+      "linked_phd_programs": []
+    },
+    {
+      "rank": 63,
+      "supervisor_id": "https://openalex.org/A5042899882",
+      "name": "Philip H. S. Torr",
+      "institution": "University of Oxford",
+      "country": "GB",
+      "contact_email": null,
+      "research_focus": [
+        "Computer science",
+        "Artificial intelligence",
+        "Computer vision",
+        "Pattern recognition (psychology)",
+        "Machine learning"
+      ],
+      "area": "representation learning",
+      "tier": "reach",
+      "scores": {
+        "overall": 0.5338,
+        "relevance": 0.3162,
+        "seniority": 1.0,
+        "evidence": 1.0,
+        "recent": 0.1,
+        "feedback_prior": 0.0,
+        "institution_prior": 0.0,
+        "area_prior": 0.0,
+        "country": "GB"
+      },
+      "evidence": [
+        {
+          "kind": "paper",
+          "title": "End-to-end representation learning for Correlation Filter based tracking",
+          "url": "https://ora.ox.ac.uk/objects/uuid:eeb997df-d953-48c5-8c72-529dd3f843d4",
+          "year": 2017,
+          "match_reason": "Matches representation learning through title/concept overlap and appears in a target-country authorship."
+        }
+      ],
+      "why_match": "Philip H. S. Torr's paper 'End-to-end representation learning for Correlation Filter based tracking' aligns with your focus on representation learning; it connects well to your background in representation learning. This makes the outreach specific rather than generic.",
+      "linked_phd_programs": []
+    },
+    {
+      "rank": 64,
+      "supervisor_id": "https://openalex.org/A5101727205",
+      "name": "Xiaodong He",
+      "institution": "Microsoft Research (United Kingdom)",
+      "country": "GB",
+      "contact_email": null,
+      "research_focus": [
+        "Computer science",
+        "Artificial intelligence",
+        "Natural language processing",
+        "Mathematics",
+        "Philosophy"
+      ],
+      "area": "representation learning",
+      "tier": "reach",
+      "scores": {
+        "overall": 0.5217,
+        "relevance": 0.3162,
+        "seniority": 0.9842,
+        "evidence": 1.0,
+        "recent": 0.0,
+        "feedback_prior": 0.0,
+        "institution_prior": 0.0,
+        "area_prior": 0.0,
+        "country": "GB"
+      },
+      "evidence": [
+        {
+          "kind": "paper",
+          "title": "Hierarchical Attention Networks for Document Classification",
+          "url": "https://doi.org/10.18653/v1/n16-1174",
+          "year": 2016,
+          "match_reason": "Matches representation learning through title/concept overlap and appears in a target-country authorship."
+        }
+      ],
+      "why_match": "Xiaodong He's paper 'Hierarchical Attention Networks for Document Classification' aligns with your focus on representation learning; it connects well to your background in document. This makes the outreach specific rather than generic.",
+      "linked_phd_programs": []
+    },
+    {
+      "rank": 65,
+      "supervisor_id": "https://openalex.org/A5072874283",
+      "name": "Markus Lappe",
+      "institution": "University of Münster",
+      "country": "DE",
+      "contact_email": null,
+      "research_focus": [
+        "Psychology",
+        "Computer science",
+        "Neuroscience",
+        "Computer vision",
+        "Artificial intelligence"
+      ],
+      "area": "computer vision",
+      "tier": "reach",
+      "scores": {
+        "overall": 0.5175,
+        "relevance": 0.3162,
+        "seniority": 0.968,
+        "evidence": 1.0,
+        "recent": 0.0,
+        "feedback_prior": 0.0,
+        "institution_prior": 0.0,
+        "area_prior": 0.0,
+        "country": "DE"
+      },
+      "evidence": [
+        {
+          "kind": "paper",
+          "title": "Deep Hierarchies in the Primate Visual Cortex: What Can We Learn for Computer Vision?",
+          "url": "https://doi.org/10.1109/tpami.2012.272",
+          "year": 2013,
+          "match_reason": "Matches computer vision through title/concept overlap and appears in a target-country authorship."
+        }
+      ],
+      "why_match": "Markus Lappe's paper 'Deep Hierarchies in the Primate Visual Cortex: What Can We Learn for Computer Vision?' aligns with your focus on computer vision; it connects well to your background in computer vision. This makes the outreach specific rather than generic.",
+      "linked_phd_programs": []
+    },
+    {
+      "rank": 66,
+      "supervisor_id": "https://openalex.org/A5020780798",
+      "name": "Matthias Rupp",
+      "institution": "University of Konstanz",
+      "country": "DE",
+      "contact_email": null,
+      "research_focus": [
+        "Chemistry",
+        "Computer science",
+        "Physics",
+        "Artificial intelligence",
+        "Mathematics"
+      ],
+      "area": "representation learning",
+      "tier": "reach",
+      "scores": {
+        "overall": 0.5167,
+        "relevance": 0.3162,
+        "seniority": 0.7804,
+        "evidence": 1.0,
+        "recent": 0.6,
+        "feedback_prior": 0.0,
+        "institution_prior": 0.0,
+        "area_prior": 0.0,
+        "country": "DE"
+      },
+      "evidence": [
+        {
+          "kind": "paper",
+          "title": "Unified representation of molecules and crystals for machine learning",
+          "url": "https://doi.org/10.1088/2632-2153/aca005",
+          "year": 2022,
+          "match_reason": "Matches representation learning through title/concept overlap and appears in a target-country authorship."
+        }
+      ],
+      "why_match": "Matthias Rupp's paper 'Unified representation of molecules and crystals for machine learning' aligns with your focus on representation learning; it connects well to your background in machine. This makes the outreach specific rather than generic.",
+      "linked_phd_programs": []
+    },
+    {
+      "rank": 67,
+      "supervisor_id": "https://openalex.org/A5047980012",
+      "name": "John Shawe‐Taylor",
+      "institution": "University College London",
+      "country": "GB",
+      "contact_email": null,
+      "research_focus": [
+        "Mathematics",
+        "Computer science",
+        "Artificial intelligence",
+        "Machine learning",
+        "Algorithm"
+      ],
+      "area": "representation learning",
+      "tier": "reach",
+      "scores": {
+        "overall": 0.5159,
+        "relevance": 0.2887,
+        "seniority": 1.0,
+        "evidence": 1.0,
+        "recent": 0.0,
+        "feedback_prior": 0.0,
+        "institution_prior": 0.0,
+        "area_prior": 0.0,
+        "country": "GB"
+      },
+      "evidence": [
+        {
+          "kind": "paper",
+          "title": "Challenges in representation learning: A report on three machine learning contests",
+          "url": "https://doi.org/10.1016/j.neunet.2014.09.005",
+          "year": 2014,
+          "match_reason": "Matches representation learning through title/concept overlap and appears in a target-country authorship."
+        }
+      ],
+      "why_match": "John Shawe‐Taylor's paper 'Challenges in representation learning: A report on three machine learning contests' aligns with your focus on representation learning; it connects well to your background in machine. This makes the outreach specific rather than generic.",
+      "linked_phd_programs": []
+    },
+    {
+      "rank": 68,
+      "supervisor_id": "https://openalex.org/A5002831957",
+      "name": "Jamie Shotton",
+      "institution": "Microsoft Research (United Kingdom)",
+      "country": "GB",
+      "contact_email": null,
+      "research_focus": [
+        "Computer science",
+        "Artificial intelligence",
+        "Computer vision",
+        "Pattern recognition (psychology)",
+        "Mathematics"
+      ],
+      "area": "computer vision",
+      "tier": "reach",
+      "scores": {
+        "overall": 0.504,
+        "relevance": 0.378,
+        "seniority": 0.8306,
+        "evidence": 1.0,
+        "recent": 0.0,
+        "feedback_prior": 0.0,
+        "institution_prior": 0.0,
+        "area_prior": 0.0,
+        "country": "GB"
+      },
+      "evidence": [
+        {
+          "kind": "paper",
+          "title": "Enhanced Computer Vision With Microsoft Kinect Sensor: A Review",
+          "url": "https://doi.org/10.1109/tcyb.2013.2265378",
+          "year": 2013,
+          "match_reason": "Matches computer vision through title/concept overlap and appears in a target-country authorship."
+        }
+      ],
+      "why_match": "Jamie Shotton's paper 'Enhanced Computer Vision With Microsoft Kinect Sensor: A Review' aligns with your focus on computer vision; it connects well to your background in computer vision. This makes the outreach specific rather than generic.",
+      "linked_phd_programs": []
+    },
+    {
+      "rank": 69,
+      "supervisor_id": "https://openalex.org/A5072235383",
+      "name": "Milagros Miceli",
+      "institution": "Technische Universität Berlin",
+      "country": "DE",
+      "contact_email": null,
+      "research_focus": [
+        "Computer science",
+        "Data science",
+        "Knowledge management",
+        "Artificial intelligence",
+        "Engineering"
+      ],
+      "area": "computer vision",
+      "tier": "reach",
+      "scores": {
+        "overall": 0.4958,
+        "relevance": 0.5,
+        "seniority": 0.5776,
+        "evidence": 0.8119,
+        "recent": 0.5,
+        "feedback_prior": 0.0,
+        "institution_prior": 0.0,
+        "area_prior": 0.0,
+        "country": "DE"
+      },
+      "evidence": [
+        {
+          "kind": "paper",
+          "title": "Documenting Computer Vision Datasets",
+          "url": "https://doi.org/10.1145/3442188.3445880",
+          "year": 2021,
+          "match_reason": "Matches computer vision through title/concept overlap and appears in a target-country authorship."
+        }
+      ],
+      "why_match": "Milagros Miceli's paper 'Documenting Computer Vision Datasets' aligns with your focus on computer vision; it connects well to your background in computer vision. This makes the outreach specific rather than generic.",
+      "linked_phd_programs": []
+    },
+    {
+      "rank": 70,
+      "supervisor_id": "https://openalex.org/A5039663126",
+      "name": "Laurenz Wiskott",
+      "institution": "Ruhr University Bochum",
+      "country": "DE",
+      "contact_email": null,
+      "research_focus": [
+        "Computer science",
+        "Artificial intelligence",
+        "Pattern recognition (psychology)",
+        "Mathematics",
+        "Physics"
+      ],
+      "area": "computer vision",
+      "tier": "reach",
+      "scores": {
+        "overall": 0.4957,
+        "relevance": 0.3162,
+        "seniority": 0.8839,
+        "evidence": 1.0,
+        "recent": 0.0,
+        "feedback_prior": 0.0,
+        "institution_prior": 0.0,
+        "area_prior": 0.0,
+        "country": "DE"
+      },
+      "evidence": [
+        {
+          "kind": "paper",
+          "title": "Deep Hierarchies in the Primate Visual Cortex: What Can We Learn for Computer Vision?",
+          "url": "https://doi.org/10.1109/tpami.2012.272",
+          "year": 2013,
+          "match_reason": "Matches computer vision through title/concept overlap and appears in a target-country authorship."
+        }
+      ],
+      "why_match": "Laurenz Wiskott's paper 'Deep Hierarchies in the Primate Visual Cortex: What Can We Learn for Computer Vision?' aligns with your focus on computer vision; it connects well to your background in computer vision. This makes the outreach specific rather than generic.",
+      "linked_phd_programs": []
+    },
+    {
+      "rank": 71,
+      "supervisor_id": "https://openalex.org/A5021756403",
+      "name": "H. Opower",
+      "institution": "Deutsches Zentrum für Luft- und Raumfahrt e. V. (DLR)",
+      "country": "DE",
+      "contact_email": null,
+      "research_focus": [
+        "Laser",
+        "Materials science",
+        "Physics",
+        "Optics",
+        "Computer science"
+      ],
+      "area": "computer vision",
+      "tier": "reach",
+      "scores": {
+        "overall": 0.4939,
+        "relevance": 0.4472,
+        "seniority": 0.6957,
+        "evidence": 1.0,
+        "recent": 0.0,
+        "feedback_prior": 0.0,
+        "institution_prior": 0.0,
+        "area_prior": 0.0,
+        "country": "DE"
+      },
+      "evidence": [
+        {
+          "kind": "paper",
+          "title": "Multiple view geometry in computer vision",
+          "url": "https://doi.org/10.1016/s0143-8166(01)00145-2",
+          "year": 2002,
+          "match_reason": "Matches computer vision through title/concept overlap and appears in a target-country authorship."
+        }
+      ],
+      "why_match": "H. Opower's paper 'Multiple view geometry in computer vision' aligns with your focus on computer vision; it connects well to your background in computer vision. This makes the outreach specific rather than generic.",
+      "linked_phd_programs": []
+    },
+    {
+      "rank": 72,
+      "supervisor_id": "https://openalex.org/A5065190539",
+      "name": "Timon Rabczuk",
+      "institution": "Bauhaus-Universität Weimar",
+      "country": "DE",
+      "contact_email": null,
+      "research_focus": [
+        "Materials science",
+        "Mathematics",
+        "Computer science",
+        "Physics",
+        "Engineering"
+      ],
+      "area": "computer vision",
+      "tier": "reach",
+      "scores": {
+        "overall": 0.4925,
+        "relevance": 0.2236,
+        "seniority": 1.0,
+        "evidence": 1.0,
+        "recent": 0.0,
+        "feedback_prior": 0.0,
+        "institution_prior": 0.0,
+        "area_prior": 0.0,
+        "country": "DE"
+      },
+      "evidence": [
+        {
+          "kind": "paper",
+          "title": "Isogeometric analysis: An overview and computer implementation aspects",
+          "url": "https://doi.org/10.1016/j.matcom.2015.05.008",
+          "year": 2015,
+          "match_reason": "Matches computer vision through title/concept overlap and appears in a target-country authorship."
+        }
+      ],
+      "why_match": "Timon Rabczuk's paper 'Isogeometric analysis: An overview and computer implementation aspects' aligns with your focus on computer vision; it connects well to your background in computer vision. This makes the outreach specific rather than generic.",
+      "linked_phd_programs": []
+    },
+    {
+      "rank": 73,
+      "supervisor_id": "https://openalex.org/A5027163198",
+      "name": "Stéphane Bordas",
+      "institution": "Cardiff University",
+      "country": "GB",
+      "contact_email": null,
+      "research_focus": [
+        "Finite element method",
+        "Computer science",
+        "Mathematics",
+        "Structural engineering",
+        "Engineering"
+      ],
+      "area": "computer vision",
+      "tier": "reach",
+      "scores": {
+        "overall": 0.4925,
+        "relevance": 0.2236,
+        "seniority": 1.0,
+        "evidence": 1.0,
+        "recent": 0.0,
+        "feedback_prior": 0.0,
+        "institution_prior": 0.0,
+        "area_prior": 0.0,
+        "country": "GB"
+      },
+      "evidence": [
+        {
+          "kind": "paper",
+          "title": "Isogeometric analysis: An overview and computer implementation aspects",
+          "url": "https://doi.org/10.1016/j.matcom.2015.05.008",
+          "year": 2015,
+          "match_reason": "Matches computer vision through title/concept overlap and appears in a target-country authorship."
+        }
+      ],
+      "why_match": "Stéphane Bordas's paper 'Isogeometric analysis: An overview and computer implementation aspects' aligns with your focus on computer vision; it connects well to your background in computer vision. This makes the outreach specific rather than generic.",
+      "linked_phd_programs": []
+    },
+    {
+      "rank": 74,
+      "supervisor_id": "https://openalex.org/A5003855956",
+      "name": "Alex Kendall",
+      "institution": "University of Cambridge",
+      "country": "GB",
+      "contact_email": null,
+      "research_focus": [
+        "Computer science",
+        "Artificial intelligence",
+        "Sociology",
+        "Pedagogy",
+        "Political science"
+      ],
+      "area": "computer vision",
+      "tier": "reach",
+      "scores": {
+        "overall": 0.4925,
+        "relevance": 0.378,
+        "seniority": 0.7554,
+        "evidence": 1.0,
+        "recent": 0.1,
+        "feedback_prior": 0.0,
+        "institution_prior": 0.0,
+        "area_prior": 0.0,
+        "country": "GB"
+      },
+      "evidence": [
+        {
+          "kind": "paper",
+          "title": "What Uncertainties Do We Need in Bayesian Deep Learning for Computer Vision?",
+          "url": "https://doi.org/10.48550/arxiv.1703.04977",
+          "year": 2017,
+          "match_reason": "Matches computer vision through title/concept overlap and appears in a target-country authorship."
+        }
+      ],
+      "why_match": "Alex Kendall's paper 'What Uncertainties Do We Need in Bayesian Deep Learning for Computer Vision?' aligns with your focus on computer vision; it connects well to your background in computer vision. This makes the outreach specific rather than generic.",
+      "linked_phd_programs": []
+    },
+    {
+      "rank": 75,
+      "supervisor_id": "https://openalex.org/A5103218891",
+      "name": "Bin Xiao",
+      "institution": "Microsoft Research (United Kingdom)",
+      "country": "GB",
+      "contact_email": null,
+      "research_focus": [
+        "Computer science",
+        "Artificial intelligence",
+        "Engineering",
+        "Mathematics",
+        "Physics"
+      ],
+      "area": "representation learning",
+      "tier": "reach",
+      "scores": {
+        "overall": 0.4908,
+        "relevance": 0.2673,
+        "seniority": 0.81,
+        "evidence": 1.0,
+        "recent": 0.4,
+        "feedback_prior": 0.0,
+        "institution_prior": 0.0,
+        "area_prior": 0.0,
+        "country": "GB"
+      },
+      "evidence": [
+        {
+          "kind": "paper",
+          "title": "HigherHRNet: Scale-Aware Representation Learning for Bottom-Up Human Pose Estimation",
+          "url": "https://doi.org/10.1109/cvpr42600.2020.00543",
+          "year": 2020,
+          "match_reason": "Matches representation learning through title/concept overlap and appears in a target-country authorship."
+        }
+      ],
+      "why_match": "Bin Xiao's paper 'HigherHRNet: Scale-Aware Representation Learning for Bottom-Up Human Pose Estimation' aligns with your focus on representation learning; it connects well to your background in representation learning. This makes the outreach specific rather than generic.",
+      "linked_phd_programs": []
+    },
+    {
+      "rank": 76,
+      "supervisor_id": "https://openalex.org/A5025916899",
+      "name": "Wanja Wellbrock",
+      "institution": "Heilbronn University",
+      "country": "DE",
+      "contact_email": null,
+      "research_focus": [
+        "Political science",
+        "Business",
+        "Humanities",
+        "Marketing",
+        "Philosophy"
+      ],
+      "area": "computer vision",
+      "tier": "reach",
+      "scores": {
+        "overall": 0.4872,
+        "relevance": 0.3536,
+        "seniority": 0.8188,
+        "evidence": 0.7934,
+        "recent": 0.3,
+        "feedback_prior": 0.0,
+        "institution_prior": 0.0,
+        "area_prior": 0.0,
+        "country": "DE"
+      },
+      "evidence": [
+        {
+          "kind": "paper",
+          "title": "Deep Learning for Industrial Computer Vision Quality Control in the Printing Industry 4.0",
+          "url": "https://doi.org/10.3390/s19183987",
+          "year": 2019,
+          "match_reason": "Matches computer vision through title/concept overlap and appears in a target-country authorship."
+        }
+      ],
+      "why_match": "Wanja Wellbrock's paper 'Deep Learning for Industrial Computer Vision Quality Control in the Printing Industry 4.0' aligns with your focus on computer vision; it connects well to your background in computer vision. This makes the outreach specific rather than generic.",
+      "linked_phd_programs": []
+    },
+    {
+      "rank": 77,
+      "supervisor_id": "https://openalex.org/A5013376373",
+      "name": "Jelena Ninić",
+      "institution": "University of Nottingham",
+      "country": "GB",
+      "contact_email": null,
+      "research_focus": [
+        "Structural engineering",
+        "Computer science",
+        "Mathematics",
+        "Physics",
+        "Engineering"
+      ],
+      "area": "computer vision",
+      "tier": "reach",
+      "scores": {
+        "overall": 0.484,
+        "relevance": 0.3015,
+        "seniority": 0.7708,
+        "evidence": 0.9362,
+        "recent": 0.4,
+        "feedback_prior": 0.0,
+        "institution_prior": 0.0,
+        "area_prior": 0.0,
+        "country": "GB"
+      },
+      "evidence": [
+        {
+          "kind": "paper",
+          "title": "BIM, machine learning and computer vision techniques in underground construction: Current status and future perspectives",
+          "url": "https://doi.org/10.1016/j.tust.2020.103677",
+          "year": 2020,
+          "match_reason": "Matches computer vision through title/concept overlap and appears in a target-country authorship."
+        }
+      ],
+      "why_match": "Jelena Ninić's paper 'BIM, machine learning and computer vision techniques in underground construction: Current status and future perspectives' aligns with your focus on computer vision; it connects well to your background in machine. This makes the outreach specific rather than generic.",
+      "linked_phd_programs": []
+    },
+    {
+      "rank": 78,
+      "supervisor_id": "https://openalex.org/A5064373793",
+      "name": "Yee Whye Teh",
+      "institution": "Oxford Centre for Computational Neuroscience",
+      "country": "GB",
+      "contact_email": null,
+      "research_focus": [
+        "Mathematics",
+        "Computer science",
+        "Artificial intelligence",
+        "Machine learning",
+        "Statistics"
+      ],
+      "area": "computer vision",
+      "tier": "reach",
+      "scores": {
+        "overall": 0.4826,
+        "relevance": 0.2121,
+        "seniority": 0.9777,
+        "evidence": 1.0,
+        "recent": 0.0,
+        "feedback_prior": 0.0,
+        "institution_prior": 0.0,
+        "area_prior": 0.0,
+        "country": "GB"
+      },
+      "evidence": [
+        {
+          "kind": "paper",
+          "title": "A Collapsed Variational Bayesian Inference Algorithm for Latent Dirichlet Allocation",
+          "url": "https://doi.org/10.21236/ada629956",
+          "year": 2007,
+          "match_reason": "Matches computer vision through title/concept overlap and appears in a target-country authorship."
+        }
+      ],
+      "why_match": "Yee Whye Teh's paper 'A Collapsed Variational Bayesian Inference Algorithm for Latent Dirichlet Allocation' aligns with your focus on computer vision; it connects well to your background in computer vision. This makes the outreach specific rather than generic.",
+      "linked_phd_programs": []
+    },
+    {
+      "rank": 79,
+      "supervisor_id": "https://openalex.org/A5008202921",
+      "name": "Gunnar Sparr",
+      "institution": "Faculty (United Kingdom)",
+      "country": "GB",
+      "contact_email": null,
+      "research_focus": [
+        "Mathematics",
+        "Computer science",
+        "Computer vision",
+        "Artificial intelligence",
+        "Geometry"
+      ],
+      "area": "computer vision",
+      "tier": "reach",
+      "scores": {
+        "overall": 0.4818,
+        "relevance": 0.4082,
+        "seniority": 0.7033,
+        "evidence": 1.0,
+        "recent": 0.0,
+        "feedback_prior": 0.0,
+        "institution_prior": 0.0,
+        "area_prior": 0.0,
+        "country": "GB"
+      },
+      "evidence": [
+        {
+          "kind": "paper",
+          "title": "Proceedings European Conference on Computer Vision 2002",
+          "url": "https://lup.lub.lu.se/record/936397",
+          "year": 2002,
+          "match_reason": "Matches computer vision through title/concept overlap and appears in a target-country authorship."
+        }
+      ],
+      "why_match": "Gunnar Sparr's paper 'Proceedings European Conference on Computer Vision 2002' aligns with your focus on computer vision; it connects well to your background in computer vision. This makes the outreach specific rather than generic.",
+      "linked_phd_programs": []
+    },
+    {
+      "rank": 80,
+      "supervisor_id": "https://openalex.org/A5073381909",
+      "name": "Ritse M. Mann",
+      "institution": "Radboud University Nijmegen",
+      "country": "NL",
+      "contact_email": null,
+      "research_focus": [
+        "Medicine",
+        "Mammography",
+        "Breast cancer",
+        "Internal medicine",
+        "Cancer"
+      ],
+      "area": "computer vision",
+      "tier": "reach",
+      "scores": {
+        "overall": 0.4749,
+        "relevance": 0.1768,
+        "seniority": 0.9973,
+        "evidence": 1.0,
+        "recent": 0.0,
+        "feedback_prior": 0.0,
+        "institution_prior": 0.0,
+        "area_prior": 0.0,
+        "country": "NL"
+      },
+      "evidence": [
+        {
+          "kind": "paper",
+          "title": "Large scale deep learning for computer aided detection of mammographic lesions",
+          "url": "https://doi.org/10.1016/j.media.2016.07.007",
+          "year": 2016,
+          "match_reason": "Matches computer vision through title/concept overlap and appears in a target-country authorship."
+        }
+      ],
+      "why_match": "Ritse M. Mann's paper 'Large scale deep learning for computer aided detection of mammographic lesions' aligns with your focus on computer vision; it connects well to your background in computer vision. This makes the outreach specific rather than generic.",
+      "linked_phd_programs": []
+    },
+    {
+      "rank": 81,
+      "supervisor_id": "https://openalex.org/A5032970359",
+      "name": "Martin Schuessler",
+      "institution": "Technische Universität Berlin",
+      "country": "DE",
+      "contact_email": null,
+      "research_focus": [
+        "Computer science",
+        "Artificial intelligence",
+        "Machine learning",
+        "Engineering",
+        "Philosophy"
+      ],
+      "area": "computer vision",
+      "tier": "reach",
+      "scores": {
+        "overall": 0.4749,
+        "relevance": 0.5,
+        "seniority": 0.5074,
+        "evidence": 0.793,
+        "recent": 0.5,
+        "feedback_prior": 0.0,
+        "institution_prior": 0.0,
+        "area_prior": 0.0,
+        "country": "DE"
+      },
+      "evidence": [
+        {
+          "kind": "paper",
+          "title": "Documenting Computer Vision Datasets",
+          "url": "https://doi.org/10.1145/3442188.3445880",
+          "year": 2021,
+          "match_reason": "Matches computer vision through title/concept overlap and appears in a target-country authorship."
+        }
+      ],
+      "why_match": "Martin Schuessler's paper 'Documenting Computer Vision Datasets' aligns with your focus on computer vision; it connects well to your background in computer vision. This makes the outreach specific rather than generic.",
+      "linked_phd_programs": []
+    },
+    {
+      "rank": 82,
+      "supervisor_id": "https://openalex.org/A5056082244",
+      "name": "James Haworth",
+      "institution": "University College London",
+      "country": "GB",
+      "contact_email": null,
+      "research_focus": [
+        "Computer science",
+        "Artificial intelligence",
+        "Data mining",
+        "Geography",
+        "Mathematics"
+      ],
+      "area": "computer vision",
+      "tier": "reach",
+      "scores": {
+        "overall": 0.4748,
+        "relevance": 0.3162,
+        "seniority": 0.7404,
+        "evidence": 0.9457,
+        "recent": 0.3,
+        "feedback_prior": 0.0,
+        "institution_prior": 0.0,
+        "area_prior": 0.0,
+        "country": "GB"
+      },
+      "evidence": [
+        {
+          "kind": "paper",
+          "title": "Understanding cities with machine eyes: A review of deep computer vision in urban analytics",
+          "url": "https://doi.org/10.1016/j.cities.2019.102481",
+          "year": 2019,
+          "match_reason": "Matches computer vision through title/concept overlap and appears in a target-country authorship."
+        }
+      ],
+      "why_match": "James Haworth's paper 'Understanding cities with machine eyes: A review of deep computer vision in urban analytics' aligns with your focus on computer vision; it connects well to your background in machine. This makes the outreach specific rather than generic.",
+      "linked_phd_programs": []
+    },
+    {
+      "rank": 83,
+      "supervisor_id": "https://openalex.org/A5048585660",
+      "name": "Javier Villalba-Díez",
+      "institution": "Heilbronn University",
+      "country": "DE",
+      "contact_email": null,
+      "research_focus": [
+        "Computer science",
+        "Business",
+        "Artificial intelligence",
+        "Mathematics",
+        "Engineering"
+      ],
+      "area": "computer vision",
+      "tier": "reach",
+      "scores": {
+        "overall": 0.4736,
+        "relevance": 0.3536,
+        "seniority": 0.7261,
+        "evidence": 0.868,
+        "recent": 0.3,
+        "feedback_prior": 0.0,
+        "institution_prior": 0.0,
+        "area_prior": 0.0,
+        "country": "DE"
+      },
+      "evidence": [
+        {
+          "kind": "paper",
+          "title": "Deep Learning for Industrial Computer Vision Quality Control in the Printing Industry 4.0",
+          "url": "https://doi.org/10.3390/s19183987",
+          "year": 2019,
+          "match_reason": "Matches computer vision through title/concept overlap and appears in a target-country authorship."
+        }
+      ],
+      "why_match": "Javier Villalba-Díez's paper 'Deep Learning for Industrial Computer Vision Quality Control in the Printing Industry 4.0' aligns with your focus on computer vision; it connects well to your background in computer vision. This makes the outreach specific rather than generic.",
+      "linked_phd_programs": []
+    },
+    {
+      "rank": 84,
+      "supervisor_id": "https://openalex.org/A5072558035",
+      "name": "Aseem Behl",
+      "institution": "Max Planck Institute for Intelligent Systems",
+      "country": "DE",
+      "contact_email": null,
+      "research_focus": [
+        "Computer science",
+        "Artificial intelligence",
+        "Computer vision",
+        "Machine learning",
+        "Mathematics"
+      ],
+      "area": "computer vision",
+      "tier": "reach",
+      "scores": {
+        "overall": 0.4728,
+        "relevance": 0.5,
+        "seniority": 0.4722,
+        "evidence": 0.9001,
+        "recent": 0.4,
+        "feedback_prior": 0.0,
+        "institution_prior": 0.0,
+        "area_prior": 0.0,
+        "country": "DE"
+      },
+      "evidence": [
+        {
+          "kind": "paper",
+          "title": "Computer Vision for Autonomous Vehicles",
+          "url": "https://doi.org/10.1561/0600000079",
+          "year": 2020,
+          "match_reason": "Matches computer vision through title/concept overlap and appears in a target-country authorship."
+        }
+      ],
+      "why_match": "Aseem Behl's paper 'Computer Vision for Autonomous Vehicles' aligns with your focus on computer vision; it connects well to your background in computer vision. This makes the outreach specific rather than generic.",
+      "linked_phd_programs": []
+    },
+    {
+      "rank": 85,
+      "supervisor_id": "https://openalex.org/A5036964569",
+      "name": "Tianling Yang",
+      "institution": "Technische Universität Berlin",
+      "country": "DE",
+      "contact_email": null,
+      "research_focus": [
+        "Computer science",
+        "Data science",
+        "Artificial intelligence",
+        "Programming language",
+        "Physics"
+      ],
+      "area": "computer vision",
+      "tier": "reach",
+      "scores": {
+        "overall": 0.471,
+        "relevance": 0.5,
+        "seniority": 0.5074,
+        "evidence": 0.765,
+        "recent": 0.5,
+        "feedback_prior": 0.0,
+        "institution_prior": 0.0,
+        "area_prior": 0.0,
+        "country": "DE"
+      },
+      "evidence": [
+        {
+          "kind": "paper",
+          "title": "Documenting Computer Vision Datasets",
+          "url": "https://doi.org/10.1145/3442188.3445880",
+          "year": 2021,
+          "match_reason": "Matches computer vision through title/concept overlap and appears in a target-country authorship."
+        }
+      ],
+      "why_match": "Tianling Yang's paper 'Documenting Computer Vision Datasets' aligns with your focus on computer vision; it connects well to your background in computer vision. This makes the outreach specific rather than generic.",
+      "linked_phd_programs": []
+    },
+    {
+      "rank": 86,
+      "supervisor_id": "https://openalex.org/A5051879845",
+      "name": "Joel Janai",
+      "institution": "Max Planck Institute for Intelligent Systems",
+      "country": "DE",
+      "contact_email": null,
+      "research_focus": [
+        "Computer science",
+        "Artificial intelligence",
+        "Computer vision",
+        "Machine learning",
+        "Mathematics"
+      ],
+      "area": "computer vision",
+      "tier": "reach",
+      "scores": {
+        "overall": 0.4683,
+        "relevance": 0.5,
+        "seniority": 0.4513,
+        "evidence": 0.9067,
+        "recent": 0.4,
+        "feedback_prior": 0.0,
+        "institution_prior": 0.0,
+        "area_prior": 0.0,
+        "country": "DE"
+      },
+      "evidence": [
+        {
+          "kind": "paper",
+          "title": "Computer Vision for Autonomous Vehicles",
+          "url": "https://doi.org/10.1561/0600000079",
+          "year": 2020,
+          "match_reason": "Matches computer vision through title/concept overlap and appears in a target-country authorship."
+        }
+      ],
+      "why_match": "Joel Janai's paper 'Computer Vision for Autonomous Vehicles' aligns with your focus on computer vision; it connects well to your background in computer vision. This makes the outreach specific rather than generic.",
+      "linked_phd_programs": []
+    },
+    {
+      "rank": 87,
+      "supervisor_id": "https://openalex.org/A5101739244",
+      "name": "Lei Zhang",
+      "institution": "Microsoft Research (United Kingdom)",
+      "country": "GB",
+      "contact_email": null,
+      "research_focus": [
+        "Computer science",
+        "Artificial intelligence",
+        "Engineering",
+        "Pattern recognition (psychology)",
+        "Physics"
+      ],
+      "area": "representation learning",
+      "tier": "reach",
+      "scores": {
+        "overall": 0.4611,
+        "relevance": 0.2673,
+        "seniority": 0.6957,
+        "evidence": 1.0,
+        "recent": 0.4,
+        "feedback_prior": 0.0,
+        "institution_prior": 0.0,
+        "area_prior": 0.0,
+        "country": "GB"
+      },
+      "evidence": [
+        {
+          "kind": "paper",
+          "title": "HigherHRNet: Scale-Aware Representation Learning for Bottom-Up Human Pose Estimation",
+          "url": "https://doi.org/10.1109/cvpr42600.2020.00543",
+          "year": 2020,
+          "match_reason": "Matches representation learning through title/concept overlap and appears in a target-country authorship."
+        }
+      ],
+      "why_match": "Lei Zhang's paper 'HigherHRNet: Scale-Aware Representation Learning for Bottom-Up Human Pose Estimation' aligns with your focus on representation learning; it connects well to your background in representation learning. This makes the outreach specific rather than generic.",
+      "linked_phd_programs": []
+    },
+    {
+      "rank": 88,
+      "supervisor_id": "https://openalex.org/A5085370896",
+      "name": "Nico Karssemeijer",
+      "institution": "Radboud University Nijmegen",
+      "country": "NL",
+      "contact_email": null,
+      "research_focus": [
+        "Medicine",
+        "Breast cancer",
+        "Mammography",
+        "Cancer",
+        "Internal medicine"
+      ],
+      "area": "computer vision",
+      "tier": "reach",
+      "scores": {
+        "overall": 0.4607,
+        "relevance": 0.1768,
+        "seniority": 0.9427,
+        "evidence": 1.0,
+        "recent": 0.0,
+        "feedback_prior": 0.0,
+        "institution_prior": 0.0,
+        "area_prior": 0.0,
+        "country": "NL"
+      },
+      "evidence": [
+        {
+          "kind": "paper",
+          "title": "Large scale deep learning for computer aided detection of mammographic lesions",
+          "url": "https://doi.org/10.1016/j.media.2016.07.007",
+          "year": 2016,
+          "match_reason": "Matches computer vision through title/concept overlap and appears in a target-country authorship."
+        }
+      ],
+      "why_match": "Nico Karssemeijer's paper 'Large scale deep learning for computer aided detection of mammographic lesions' aligns with your focus on computer vision; it connects well to your background in computer vision. This makes the outreach specific rather than generic.",
+      "linked_phd_programs": []
+    },
+    {
+      "rank": 89,
+      "supervisor_id": "https://openalex.org/A5083128670",
+      "name": "Fabian J. Theis",
+      "institution": "Helmholtz Zentrum München",
+      "country": "DE",
+      "contact_email": null,
+      "research_focus": [
+        "Biology",
+        "Computer science",
+        "Artificial intelligence",
+        "Gene",
+        "Genetics"
+      ],
+      "area": "computer vision",
+      "tier": "reach",
+      "scores": {
+        "overall": 0.46,
+        "relevance": 0.0,
+        "seniority": 1.0,
+        "evidence": 1.0,
+        "recent": 0.6,
+        "feedback_prior": 0.0,
+        "institution_prior": 0.0,
+        "area_prior": 0.0,
+        "country": "DE"
+      },
+      "evidence": [
+        {
+          "kind": "paper",
+          "title": "A Python library for probabilistic analysis of single-cell omics data",
+          "url": "https://doi.org/10.1038/s41587-021-01206-w",
+          "year": 2022,
+          "match_reason": "Matches computer vision through title/concept overlap and appears in a target-country authorship."
+        }
+      ],
+      "why_match": "Fabian J. Theis's paper 'A Python library for probabilistic analysis of single-cell omics data' aligns with your focus on computer vision; it connects well to your background in python. This makes the outreach specific rather than generic.",
+      "linked_phd_programs": []
+    },
+    {
+      "rank": 90,
+      "supervisor_id": "https://openalex.org/A5013638126",
+      "name": "Michael M. Bronstein",
+      "institution": "Imperial College London",
+      "country": "GB",
+      "contact_email": null,
+      "research_focus": [
+        "Mathematics",
+        "Computer science",
+        "Artificial intelligence",
+        "Algorithm",
+        "Theoretical computer science"
+      ],
+      "area": "representation learning",
+      "tier": "reach",
+      "scores": {
+        "overall": 0.4594,
+        "relevance": 0.0651,
+        "seniority": 1.0,
+        "evidence": 1.0,
+        "recent": 0.3,
+        "feedback_prior": 0.0,
+        "institution_prior": 0.0,
+        "area_prior": 0.0,
+        "country": "GB"
+      },
+      "evidence": [
+        {
+          "kind": "paper",
+          "title": "Dynamic Graph CNN for Learning on Point Clouds",
+          "url": "https://doi.org/10.1145/3326362",
+          "year": 2019,
+          "match_reason": "Matches representation learning through title/concept overlap and appears in a target-country authorship."
+        }
+      ],
+      "why_match": "Michael M. Bronstein's paper 'Dynamic Graph CNN for Learning on Point Clouds' aligns with your focus on representation learning; it connects well to your background in representation learning. This makes the outreach specific rather than generic.",
+      "linked_phd_programs": []
+    },
+    {
+      "rank": 91,
+      "supervisor_id": "https://openalex.org/A5006533777",
+      "name": "Rémi Munos",
+      "institution": "Google DeepMind (United Kingdom)",
+      "country": "GB",
+      "contact_email": null,
+      "research_focus": [
+        "Computer science",
+        "Mathematics",
+        "Artificial intelligence",
+        "Mathematical optimization",
+        "Statistics"
+      ],
+      "area": "representation learning",
+      "tier": "reach",
+      "scores": {
+        "overall": 0.4587,
+        "relevance": 0.0828,
+        "seniority": 0.9421,
+        "evidence": 1.0,
+        "recent": 0.4,
+        "feedback_prior": 0.0,
+        "institution_prior": 0.0,
+        "area_prior": 0.0,
+        "country": "GB"
+      },
+      "evidence": [
+        {
+          "kind": "paper",
+          "title": "Bootstrap your own latent: A new approach to self-supervised Learning",
+          "url": "https://doi.org/10.48550/arxiv.2006.07733",
+          "year": 2020,
+          "match_reason": "Matches representation learning through title/concept overlap and appears in a target-country authorship."
+        }
+      ],
+      "why_match": "Rémi Munos's paper 'Bootstrap your own latent: A new approach to self-supervised Learning' aligns with your focus on representation learning; it connects well to your background in representation learning. This makes the outreach specific rather than generic.",
+      "linked_phd_programs": []
+    },
+    {
+      "rank": 92,
+      "supervisor_id": "https://openalex.org/A5041722253",
+      "name": "Zbigniew Wojna",
+      "institution": "University College London",
+      "country": "GB",
+      "contact_email": null,
+      "research_focus": [
+        "Computer science",
+        "Artificial intelligence",
+        "Pattern recognition (psychology)",
+        "Algorithm",
+        "Computer vision"
+      ],
+      "area": "computer vision",
+      "tier": "reach",
+      "scores": {
+        "overall": 0.4558,
+        "relevance": 0.4472,
+        "seniority": 0.5493,
+        "evidence": 1.0,
+        "recent": 0.0,
+        "feedback_prior": 0.0,
+        "institution_prior": 0.0,
+        "area_prior": 0.0,
+        "country": "GB"
+      },
+      "evidence": [
+        {
+          "kind": "paper",
+          "title": "Rethinking the Inception Architecture for Computer Vision",
+          "url": "https://doi.org/10.1109/cvpr.2016.308",
+          "year": 2016,
+          "match_reason": "Matches computer vision through title/concept overlap and appears in a target-country authorship."
+        }
+      ],
+      "why_match": "Zbigniew Wojna's paper 'Rethinking the Inception Architecture for Computer Vision' aligns with your focus on computer vision; it connects well to your background in computer vision. This makes the outreach specific rather than generic.",
+      "linked_phd_programs": []
+    },
+    {
+      "rank": 93,
+      "supervisor_id": "https://openalex.org/A5046665161",
+      "name": "Patrick Rinke",
+      "institution": "Technical University of Munich",
+      "country": "DE",
+      "contact_email": null,
+      "research_focus": [
+        "Physics",
+        "Materials science",
+        "Computer science",
+        "Chemistry",
+        "Quantum mechanics"
+      ],
+      "area": "representation learning",
+      "tier": "reach",
+      "scores": {
+        "overall": 0.4521,
+        "relevance": 0.0618,
+        "seniority": 0.9763,
+        "evidence": 1.0,
+        "recent": 0.3,
+        "feedback_prior": 0.0,
+        "institution_prior": 0.0,
+        "area_prior": 0.0,
+        "country": "DE"
+      },
+      "evidence": [
+        {
+          "kind": "paper",
+          "title": "DScribe: Library of descriptors for machine learning in materials science",
+          "url": "https://doi.org/10.1016/j.cpc.2019.106949",
+          "year": 2019,
+          "match_reason": "Matches representation learning through title/concept overlap and appears in a target-country authorship."
+        }
+      ],
+      "why_match": "Patrick Rinke's paper 'DScribe: Library of descriptors for machine learning in materials science' aligns with your focus on representation learning; it connects well to your background in machine. This makes the outreach specific rather than generic.",
+      "linked_phd_programs": []
+    },
+    {
+      "rank": 94,
+      "supervisor_id": "https://openalex.org/A5074309419",
+      "name": "Peer Bork",
+      "institution": "Ludwig-Maximilians-Universität München",
+      "country": "DE",
+      "contact_email": null,
+      "research_focus": [
+        "Biology",
+        "Gene",
+        "Computer science",
+        "Genetics",
+        "Computational biology"
+      ],
+      "area": "representation learning",
+      "tier": "reach",
+      "scores": {
+        "overall": 0.452,
+        "relevance": 0.0,
+        "seniority": 1.0,
+        "evidence": 1.0,
+        "recent": 0.5,
+        "feedback_prior": 0.0,
+        "institution_prior": 0.0,
+        "area_prior": 0.0,
+        "country": "DE"
+      },
+      "evidence": [
+        {
+          "kind": "paper",
+          "title": "Swarm Learning for decentralized and confidential clinical machine learning",
+          "url": "https://doi.org/10.1038/s41586-021-03583-3",
+          "year": 2021,
+          "match_reason": "Matches representation learning through title/concept overlap and appears in a target-country authorship."
+        }
+      ],
+      "why_match": "Peer Bork's paper 'Swarm Learning for decentralized and confidential clinical machine learning' aligns with your focus on representation learning; it connects well to your background in machine. This makes the outreach specific rather than generic.",
+      "linked_phd_programs": []
+    },
+    {
+      "rank": 95,
+      "supervisor_id": "https://openalex.org/A5059435501",
+      "name": "Stefan Schreiber",
+      "institution": "Christian-Albrechts-Universität zu Kiel",
+      "country": "DE",
+      "contact_email": null,
+      "research_focus": [
+        "Medicine",
+        "Biology",
+        "Internal medicine",
+        "Disease",
+        "Genetics"
+      ],
+      "area": "representation learning",
+      "tier": "reach",
+      "scores": {
+        "overall": 0.452,
+        "relevance": 0.0,
+        "seniority": 1.0,
+        "evidence": 1.0,
+        "recent": 0.5,
+        "feedback_prior": 0.0,
+        "institution_prior": 0.0,
+        "area_prior": 0.0,
+        "country": "DE"
+      },
+      "evidence": [
+        {
+          "kind": "paper",
+          "title": "Swarm Learning for decentralized and confidential clinical machine learning",
+          "url": "https://doi.org/10.1038/s41586-021-03583-3",
+          "year": 2021,
+          "match_reason": "Matches representation learning through title/concept overlap and appears in a target-country authorship."
+        }
+      ],
+      "why_match": "Stefan Schreiber's paper 'Swarm Learning for decentralized and confidential clinical machine learning' aligns with your focus on representation learning; it connects well to your background in machine. This makes the outreach specific rather than generic.",
+      "linked_phd_programs": []
+    },
+    {
+      "rank": 96,
+      "supervisor_id": "https://openalex.org/A5027955775",
+      "name": "Mihai G. Netea",
+      "institution": "University of Bonn",
+      "country": "DE",
+      "contact_email": null,
+      "research_focus": [
+        "Medicine",
+        "Biology",
+        "Internal medicine",
+        "Immune system",
+        "Immunology"
+      ],
+      "area": "representation learning",
+      "tier": "reach",
+      "scores": {
+        "overall": 0.452,
+        "relevance": 0.0,
+        "seniority": 1.0,
+        "evidence": 1.0,
+        "recent": 0.5,
+        "feedback_prior": 0.0,
+        "institution_prior": 0.0,
+        "area_prior": 0.0,
+        "country": "DE"
+      },
+      "evidence": [
+        {
+          "kind": "paper",
+          "title": "Swarm Learning for decentralized and confidential clinical machine learning",
+          "url": "https://doi.org/10.1038/s41586-021-03583-3",
+          "year": 2021,
+          "match_reason": "Matches representation learning through title/concept overlap and appears in a target-country authorship."
+        }
+      ],
+      "why_match": "Mihai G. Netea's paper 'Swarm Learning for decentralized and confidential clinical machine learning' aligns with your focus on representation learning; it connects well to your background in machine. This makes the outreach specific rather than generic.",
+      "linked_phd_programs": []
+    },
+    {
+      "rank": 97,
+      "supervisor_id": "https://openalex.org/A5054564152",
+      "name": "Philip Rosenstiel",
+      "institution": "Radboud University Nijmegen",
+      "country": "NL",
+      "contact_email": null,
+      "research_focus": [
+        "Medicine",
+        "Biology",
+        "Genetics",
+        "Gene",
+        "Immunology"
+      ],
+      "area": "representation learning",
+      "tier": "reach",
+      "scores": {
+        "overall": 0.452,
+        "relevance": 0.0,
+        "seniority": 1.0,
+        "evidence": 1.0,
+        "recent": 0.5,
+        "feedback_prior": 0.0,
+        "institution_prior": 0.0,
+        "area_prior": 0.0,
+        "country": "NL"
+      },
+      "evidence": [
+        {
+          "kind": "paper",
+          "title": "Swarm Learning for decentralized and confidential clinical machine learning",
+          "url": "https://doi.org/10.1038/s41586-021-03583-3",
+          "year": 2021,
+          "match_reason": "Matches representation learning through title/concept overlap and appears in a target-country authorship."
+        }
+      ],
+      "why_match": "Philip Rosenstiel's paper 'Swarm Learning for decentralized and confidential clinical machine learning' aligns with your focus on representation learning; it connects well to your background in machine. This makes the outreach specific rather than generic.",
+      "linked_phd_programs": []
+    },
+    {
+      "rank": 98,
+      "supervisor_id": "https://openalex.org/A5078248666",
+      "name": "Peter Nürnberg",
+      "institution": "University of Cologne",
+      "country": "DE",
+      "contact_email": null,
+      "research_focus": [
+        "Biology",
+        "Medicine",
+        "Genetics",
+        "Gene",
+        "Mutation"
+      ],
+      "area": "representation learning",
+      "tier": "reach",
+      "scores": {
+        "overall": 0.452,
+        "relevance": 0.0,
+        "seniority": 1.0,
+        "evidence": 1.0,
+        "recent": 0.5,
+        "feedback_prior": 0.0,
+        "institution_prior": 0.0,
+        "area_prior": 0.0,
+        "country": "DE"
+      },
+      "evidence": [
+        {
+          "kind": "paper",
+          "title": "Swarm Learning for decentralized and confidential clinical machine learning",
+          "url": "https://doi.org/10.1038/s41586-021-03583-3",
+          "year": 2021,
+          "match_reason": "Matches representation learning through title/concept overlap and appears in a target-country authorship."
+        }
+      ],
+      "why_match": "Peter Nürnberg's paper 'Swarm Learning for decentralized and confidential clinical machine learning' aligns with your focus on representation learning; it connects well to your background in machine. This makes the outreach specific rather than generic.",
+      "linked_phd_programs": []
+    },
+    {
+      "rank": 99,
+      "supervisor_id": "https://openalex.org/A5019976194",
+      "name": "Nikolaus Marx",
+      "institution": "University Hospital Bonn",
+      "country": "DE",
+      "contact_email": null,
+      "research_focus": [
+        "Medicine",
+        "Diabetes mellitus",
+        "Cardiology",
+        "Internal medicine",
+        "Endocrinology"
+      ],
+      "area": "representation learning",
+      "tier": "reach",
+      "scores": {
+        "overall": 0.452,
+        "relevance": 0.0,
+        "seniority": 1.0,
+        "evidence": 1.0,
+        "recent": 0.5,
+        "feedback_prior": 0.0,
+        "institution_prior": 0.0,
+        "area_prior": 0.0,
+        "country": "DE"
+      },
+      "evidence": [
+        {
+          "kind": "paper",
+          "title": "Swarm Learning for decentralized and confidential clinical machine learning",
+          "url": "https://doi.org/10.1038/s41586-021-03583-3",
+          "year": 2021,
+          "match_reason": "Matches representation learning through title/concept overlap and appears in a target-country authorship."
+        }
+      ],
+      "why_match": "Nikolaus Marx's paper 'Swarm Learning for decentralized and confidential clinical machine learning' aligns with your focus on representation learning; it connects well to your background in machine. This makes the outreach specific rather than generic.",
+      "linked_phd_programs": []
+    },
+    {
+      "rank": 100,
+      "supervisor_id": "https://openalex.org/A5025445136",
+      "name": "Peter Pickkers",
+      "institution": "Radboud University Nijmegen",
+      "country": "NL",
+      "contact_email": null,
+      "research_focus": [
+        "Medicine",
+        "Biology",
+        "Intensive care medicine",
+        "Immunology",
+        "Internal medicine"
+      ],
+      "area": "representation learning",
+      "tier": "reach",
+      "scores": {
+        "overall": 0.452,
+        "relevance": 0.0,
+        "seniority": 1.0,
+        "evidence": 1.0,
+        "recent": 0.5,
+        "feedback_prior": 0.0,
+        "institution_prior": 0.0,
+        "area_prior": 0.0,
+        "country": "NL"
+      },
+      "evidence": [
+        {
+          "kind": "paper",
+          "title": "Swarm Learning for decentralized and confidential clinical machine learning",
+          "url": "https://doi.org/10.1038/s41586-021-03583-3",
+          "year": 2021,
+          "match_reason": "Matches representation learning through title/concept overlap and appears in a target-country authorship."
+        }
+      ],
+      "why_match": "Peter Pickkers's paper 'Swarm Learning for decentralized and confidential clinical machine learning' aligns with your focus on representation learning; it connects well to your background in machine. This makes the outreach specific rather than generic.",
+      "linked_phd_programs": []
+    },
+    {
+      "rank": 101,
+      "supervisor_id": "https://openalex.org/A5020280119",
+      "name": "Andreas Keller",
+      "institution": "Saarland University",
+      "country": "DE",
+      "contact_email": null,
+      "research_focus": [
+        "Medicine",
+        "Biology",
+        "Computational biology",
+        "Gene",
+        "Genetics"
+      ],
+      "area": "representation learning",
+      "tier": "reach",
+      "scores": {
+        "overall": 0.452,
+        "relevance": 0.0,
+        "seniority": 1.0,
+        "evidence": 1.0,
+        "recent": 0.5,
+        "feedback_prior": 0.0,
+        "institution_prior": 0.0,
+        "area_prior": 0.0,
+        "country": "DE"
+      },
+      "evidence": [
+        {
+          "kind": "paper",
+          "title": "Swarm Learning for decentralized and confidential clinical machine learning",
+          "url": "https://doi.org/10.1038/s41586-021-03583-3",
+          "year": 2021,
+          "match_reason": "Matches representation learning through title/concept overlap and appears in a target-country authorship."
+        }
+      ],
+      "why_match": "Andreas Keller's paper 'Swarm Learning for decentralized and confidential clinical machine learning' aligns with your focus on representation learning; it connects well to your background in machine. This makes the outreach specific rather than generic.",
+      "linked_phd_programs": []
+    },
+    {
+      "rank": 102,
+      "supervisor_id": "https://openalex.org/A5026837875",
+      "name": "Ezio Bonifacio",
+      "institution": "Berlin-Brandenburger Centrum für Regenerative Therapien",
+      "country": "DE",
+      "contact_email": null,
+      "research_focus": [
+        "Medicine",
+        "Internal medicine",
+        "Endocrinology",
+        "Diabetes mellitus",
+        "Immunology"
+      ],
+      "area": "representation learning",
+      "tier": "reach",
+      "scores": {
+        "overall": 0.452,
+        "relevance": 0.0,
+        "seniority": 1.0,
+        "evidence": 1.0,
+        "recent": 0.5,
+        "feedback_prior": 0.0,
+        "institution_prior": 0.0,
+        "area_prior": 0.0,
+        "country": "DE"
+      },
+      "evidence": [
+        {
+          "kind": "paper",
+          "title": "Swarm Learning for decentralized and confidential clinical machine learning",
+          "url": "https://doi.org/10.1038/s41586-021-03583-3",
+          "year": 2021,
+          "match_reason": "Matches representation learning through title/concept overlap and appears in a target-country authorship."
+        }
+      ],
+      "why_match": "Ezio Bonifacio's paper 'Swarm Learning for decentralized and confidential clinical machine learning' aligns with your focus on representation learning; it connects well to your background in machine. This makes the outreach specific rather than generic.",
+      "linked_phd_programs": []
+    },
+    {
+      "rank": 103,
+      "supervisor_id": "https://openalex.org/A5038373469",
+      "name": "Janine Altmüller",
+      "institution": "University of Cologne",
+      "country": "DE",
+      "contact_email": null,
+      "research_focus": [
+        "Biology",
+        "Medicine",
+        "Genetics",
+        "Mutation",
+        "Gene"
+      ],
+      "area": "representation learning",
+      "tier": "reach",
+      "scores": {
+        "overall": 0.452,
+        "relevance": 0.0,
+        "seniority": 1.0,
+        "evidence": 1.0,
+        "recent": 0.5,
+        "feedback_prior": 0.0,
+        "institution_prior": 0.0,
+        "area_prior": 0.0,
+        "country": "DE"
+      },
+      "evidence": [
+        {
+          "kind": "paper",
+          "title": "Swarm Learning for decentralized and confidential clinical machine learning",
+          "url": "https://doi.org/10.1038/s41586-021-03583-3",
+          "year": 2021,
+          "match_reason": "Matches representation learning through title/concept overlap and appears in a target-country authorship."
+        }
+      ],
+      "why_match": "Janine Altmüller's paper 'Swarm Learning for decentralized and confidential clinical machine learning' aligns with your focus on representation learning; it connects well to your background in machine. This makes the outreach specific rather than generic.",
+      "linked_phd_programs": []
+    },
+    {
+      "rank": 104,
+      "supervisor_id": "https://openalex.org/A5063444804",
+      "name": "Olaf Rieß",
+      "institution": "University Hospital Schleswig-Holstein",
+      "country": "DE",
+      "contact_email": null,
+      "research_focus": [
+        "Medicine",
+        "Biology",
+        "Genetics",
+        "Gene",
+        "Disease"
+      ],
+      "area": "representation learning",
+      "tier": "reach",
+      "scores": {
+        "overall": 0.452,
+        "relevance": 0.0,
+        "seniority": 1.0,
+        "evidence": 1.0,
+        "recent": 0.5,
+        "feedback_prior": 0.0,
+        "institution_prior": 0.0,
+        "area_prior": 0.0,
+        "country": "DE"
+      },
+      "evidence": [
+        {
+          "kind": "paper",
+          "title": "Swarm Learning for decentralized and confidential clinical machine learning",
+          "url": "https://doi.org/10.1038/s41586-021-03583-3",
+          "year": 2021,
+          "match_reason": "Matches representation learning through title/concept overlap and appears in a target-country authorship."
+        }
+      ],
+      "why_match": "Olaf Rieß's paper 'Swarm Learning for decentralized and confidential clinical machine learning' aligns with your focus on representation learning; it connects well to your background in machine. This makes the outreach specific rather than generic.",
+      "linked_phd_programs": []
+    },
+    {
+      "rank": 105,
+      "supervisor_id": "https://openalex.org/A5051567097",
+      "name": "Robert Bals",
+      "institution": "University of Cologne",
+      "country": "DE",
+      "contact_email": null,
+      "research_focus": [
+        "Medicine",
+        "COPD",
+        "Biology",
+        "Internal medicine",
+        "Immunology"
+      ],
+      "area": "representation learning",
+      "tier": "reach",
+      "scores": {
+        "overall": 0.452,
+        "relevance": 0.0,
+        "seniority": 1.0,
+        "evidence": 1.0,
+        "recent": 0.5,
+        "feedback_prior": 0.0,
+        "institution_prior": 0.0,
+        "area_prior": 0.0,
+        "country": "DE"
+      },
+      "evidence": [
+        {
+          "kind": "paper",
+          "title": "Swarm Learning for decentralized and confidential clinical machine learning",
+          "url": "https://doi.org/10.1038/s41586-021-03583-3",
+          "year": 2021,
+          "match_reason": "Matches representation learning through title/concept overlap and appears in a target-country authorship."
+        }
+      ],
+      "why_match": "Robert Bals's paper 'Swarm Learning for decentralized and confidential clinical machine learning' aligns with your focus on representation learning; it connects well to your background in machine. This makes the outreach specific rather than generic.",
+      "linked_phd_programs": []
+    },
+    {
+      "rank": 106,
+      "supervisor_id": "https://openalex.org/A5070612619",
+      "name": "Christiane Kühl",
+      "institution": "RWTH Aachen University",
+      "country": "DE",
+      "contact_email": null,
+      "research_focus": [
+        "Medicine",
+        "Internal medicine",
+        "Computer science",
+        "Radiology",
+        "Nuclear medicine"
+      ],
+      "area": "representation learning",
+      "tier": "reach",
+      "scores": {
+        "overall": 0.452,
+        "relevance": 0.0,
+        "seniority": 1.0,
+        "evidence": 1.0,
+        "recent": 0.5,
+        "feedback_prior": 0.0,
+        "institution_prior": 0.0,
+        "area_prior": 0.0,
+        "country": "DE"
+      },
+      "evidence": [
+        {
+          "kind": "paper",
+          "title": "Swarm Learning for decentralized and confidential clinical machine learning",
+          "url": "https://doi.org/10.1038/s41586-021-03583-3",
+          "year": 2021,
+          "match_reason": "Matches representation learning through title/concept overlap and appears in a target-country authorship."
+        }
+      ],
+      "why_match": "Christiane Kühl's paper 'Swarm Learning for decentralized and confidential clinical machine learning' aligns with your focus on representation learning; it connects well to your background in machine. This makes the outreach specific rather than generic.",
+      "linked_phd_programs": []
+    },
+    {
+      "rank": 107,
+      "supervisor_id": "https://openalex.org/A5088085534",
+      "name": "Alexander Goesmann",
+      "institution": "German Center for Infection Research",
+      "country": "DE",
+      "contact_email": null,
+      "research_focus": [
+        "Biology",
+        "Genome",
+        "Genetics",
+        "Gene",
+        "Computational biology"
+      ],
+      "area": "representation learning",
+      "tier": "reach",
+      "scores": {
+        "overall": 0.452,
+        "relevance": 0.0,
+        "seniority": 1.0,
+        "evidence": 1.0,
+        "recent": 0.5,
+        "feedback_prior": 0.0,
+        "institution_prior": 0.0,
+        "area_prior": 0.0,
+        "country": "DE"
+      },
+      "evidence": [
+        {
+          "kind": "paper",
+          "title": "Swarm Learning for decentralized and confidential clinical machine learning",
+          "url": "https://doi.org/10.1038/s41586-021-03583-3",
+          "year": 2021,
+          "match_reason": "Matches representation learning through title/concept overlap and appears in a target-country authorship."
+        }
+      ],
+      "why_match": "Alexander Goesmann's paper 'Swarm Learning for decentralized and confidential clinical machine learning' aligns with your focus on representation learning; it connects well to your background in machine. This makes the outreach specific rather than generic.",
+      "linked_phd_programs": []
+    },
+    {
+      "rank": 108,
+      "supervisor_id": "https://openalex.org/A5006198673",
+      "name": "Markus Cornberg",
+      "institution": "Charité - Universitätsmedizin Berlin",
+      "country": "DE",
+      "contact_email": null,
+      "research_focus": [
+        "Medicine",
+        "Virology",
+        "Internal medicine",
+        "Virus",
+        "Immunology"
+      ],
+      "area": "representation learning",
+      "tier": "reach",
+      "scores": {
+        "overall": 0.452,
+        "relevance": 0.0,
+        "seniority": 1.0,
+        "evidence": 1.0,
+        "recent": 0.5,
+        "feedback_prior": 0.0,
+        "institution_prior": 0.0,
+        "area_prior": 0.0,
+        "country": "DE"
+      },
+      "evidence": [
+        {
+          "kind": "paper",
+          "title": "Swarm Learning for decentralized and confidential clinical machine learning",
+          "url": "https://doi.org/10.1038/s41586-021-03583-3",
+          "year": 2021,
+          "match_reason": "Matches representation learning through title/concept overlap and appears in a target-country authorship."
+        }
+      ],
+      "why_match": "Markus Cornberg's paper 'Swarm Learning for decentralized and confidential clinical machine learning' aligns with your focus on representation learning; it connects well to your background in machine. This makes the outreach specific rather than generic.",
+      "linked_phd_programs": []
+    },
+    {
+      "rank": 109,
+      "supervisor_id": "https://openalex.org/A5004014878",
+      "name": "Michael Backes",
+      "institution": "University of Bonn",
+      "country": "DE",
+      "contact_email": null,
+      "research_focus": [
+        "Physics",
+        "Computer science",
+        "Astrophysics",
+        "Astronomy",
+        "Computer security"
+      ],
+      "area": "representation learning",
+      "tier": "reach",
+      "scores": {
+        "overall": 0.452,
+        "relevance": 0.0,
+        "seniority": 1.0,
+        "evidence": 1.0,
+        "recent": 0.5,
+        "feedback_prior": 0.0,
+        "institution_prior": 0.0,
+        "area_prior": 0.0,
+        "country": "DE"
+      },
+      "evidence": [
+        {
+          "kind": "paper",
+          "title": "Swarm Learning for decentralized and confidential clinical machine learning",
+          "url": "https://doi.org/10.1038/s41586-021-03583-3",
+          "year": 2021,
+          "match_reason": "Matches representation learning through title/concept overlap and appears in a target-country authorship."
+        }
+      ],
+      "why_match": "Michael Backes's paper 'Swarm Learning for decentralized and confidential clinical machine learning' aligns with your focus on representation learning; it connects well to your background in machine. This makes the outreach specific rather than generic.",
+      "linked_phd_programs": []
+    },
+    {
+      "rank": 110,
+      "supervisor_id": "https://openalex.org/A5049305761",
+      "name": "Peter Boor",
+      "institution": "RWTH Aachen University",
+      "country": "DE",
+      "contact_email": null,
+      "research_focus": [
+        "Medicine",
+        "Biology",
+        "Pathology",
+        "Internal medicine",
+        "Kidney"
+      ],
+      "area": "representation learning",
+      "tier": "reach",
+      "scores": {
+        "overall": 0.452,
+        "relevance": 0.0,
+        "seniority": 1.0,
+        "evidence": 1.0,
+        "recent": 0.5,
+        "feedback_prior": 0.0,
+        "institution_prior": 0.0,
+        "area_prior": 0.0,
+        "country": "DE"
+      },
+      "evidence": [
+        {
+          "kind": "paper",
+          "title": "Swarm Learning for decentralized and confidential clinical machine learning",
+          "url": "https://doi.org/10.1038/s41586-021-03583-3",
+          "year": 2021,
+          "match_reason": "Matches representation learning through title/concept overlap and appears in a target-country authorship."
+        }
+      ],
+      "why_match": "Peter Boor's paper 'Swarm Learning for decentralized and confidential clinical machine learning' aligns with your focus on representation learning; it connects well to your background in machine. This makes the outreach specific rather than generic.",
+      "linked_phd_programs": []
+    },
+    {
+      "rank": 111,
+      "supervisor_id": "https://openalex.org/A5022079984",
+      "name": "Thomas Eggermann",
+      "institution": "RWTH Aachen University",
+      "country": "DE",
+      "contact_email": null,
+      "research_focus": [
+        "Medicine",
+        "Biology",
+        "Genetics",
+        "Gene",
+        "Gene expression"
+      ],
+      "area": "representation learning",
+      "tier": "reach",
+      "scores": {
+        "overall": 0.452,
+        "relevance": 0.0,
+        "seniority": 1.0,
+        "evidence": 1.0,
+        "recent": 0.5,
+        "feedback_prior": 0.0,
+        "institution_prior": 0.0,
+        "area_prior": 0.0,
+        "country": "DE"
+      },
+      "evidence": [
+        {
+          "kind": "paper",
+          "title": "Swarm Learning for decentralized and confidential clinical machine learning",
+          "url": "https://doi.org/10.1038/s41586-021-03583-3",
+          "year": 2021,
+          "match_reason": "Matches representation learning through title/concept overlap and appears in a target-country authorship."
+        }
+      ],
+      "why_match": "Thomas Eggermann's paper 'Swarm Learning for decentralized and confidential clinical machine learning' aligns with your focus on representation learning; it connects well to your background in machine. This makes the outreach specific rather than generic.",
+      "linked_phd_programs": []
+    },
+    {
+      "rank": 112,
+      "supervisor_id": "https://openalex.org/A5064776829",
+      "name": "Gernot Marx",
+      "institution": "RWTH Aachen University",
+      "country": "DE",
+      "contact_email": null,
+      "research_focus": [
+        "Medicine",
+        "Sepsis",
+        "Intensive care medicine",
+        "Internal medicine",
+        "Anesthesia"
+      ],
+      "area": "representation learning",
+      "tier": "reach",
+      "scores": {
+        "overall": 0.452,
+        "relevance": 0.0,
+        "seniority": 1.0,
+        "evidence": 1.0,
+        "recent": 0.5,
+        "feedback_prior": 0.0,
+        "institution_prior": 0.0,
+        "area_prior": 0.0,
+        "country": "DE"
+      },
+      "evidence": [
+        {
+          "kind": "paper",
+          "title": "Swarm Learning for decentralized and confidential clinical machine learning",
+          "url": "https://doi.org/10.1038/s41586-021-03583-3",
+          "year": 2021,
+          "match_reason": "Matches representation learning through title/concept overlap and appears in a target-country authorship."
+        }
+      ],
+      "why_match": "Gernot Marx's paper 'Swarm Learning for decentralized and confidential clinical machine learning' aligns with your focus on representation learning; it connects well to your background in machine. This makes the outreach specific rather than generic.",
+      "linked_phd_programs": []
+    },
+    {
+      "rank": 113,
+      "supervisor_id": "https://openalex.org/A5083976399",
+      "name": "Dirk Müller‐Wieland",
+      "institution": "RWTH Aachen University",
+      "country": "DE",
+      "contact_email": null,
+      "research_focus": [
+        "Medicine",
+        "Diabetes mellitus",
+        "Internal medicine",
+        "Endocrinology",
+        "Gynecology"
+      ],
+      "area": "representation learning",
+      "tier": "reach",
+      "scores": {
+        "overall": 0.452,
+        "relevance": 0.0,
+        "seniority": 1.0,
+        "evidence": 1.0,
+        "recent": 0.5,
+        "feedback_prior": 0.0,
+        "institution_prior": 0.0,
+        "area_prior": 0.0,
+        "country": "DE"
+      },
+      "evidence": [
+        {
+          "kind": "paper",
+          "title": "Swarm Learning for decentralized and confidential clinical machine learning",
+          "url": "https://doi.org/10.1038/s41586-021-03583-3",
+          "year": 2021,
+          "match_reason": "Matches representation learning through title/concept overlap and appears in a target-country authorship."
+        }
+      ],
+      "why_match": "Dirk Müller‐Wieland's paper 'Swarm Learning for decentralized and confidential clinical machine learning' aligns with your focus on representation learning; it connects well to your background in machine. This makes the outreach specific rather than generic.",
+      "linked_phd_programs": []
+    },
+    {
+      "rank": 114,
+      "supervisor_id": "https://openalex.org/A5001814278",
+      "name": "Michael Bitzer",
+      "institution": "University of Tübingen",
+      "country": "DE",
+      "contact_email": null,
+      "research_focus": [
+        "Medicine",
+        "Biology",
+        "Internal medicine",
+        "Cancer research",
+        "Cancer"
+      ],
+      "area": "representation learning",
+      "tier": "reach",
+      "scores": {
+        "overall": 0.452,
+        "relevance": 0.0,
+        "seniority": 1.0,
+        "evidence": 1.0,
+        "recent": 0.5,
+        "feedback_prior": 0.0,
+        "institution_prior": 0.0,
+        "area_prior": 0.0,
+        "country": "DE"
+      },
+      "evidence": [
+        {
+          "kind": "paper",
+          "title": "Swarm Learning for decentralized and confidential clinical machine learning",
+          "url": "https://doi.org/10.1038/s41586-021-03583-3",
+          "year": 2021,
+          "match_reason": "Matches representation learning through title/concept overlap and appears in a target-country authorship."
+        }
+      ],
+      "why_match": "Michael Bitzer's paper 'Swarm Learning for decentralized and confidential clinical machine learning' aligns with your focus on representation learning; it connects well to your background in machine. This makes the outreach specific rather than generic.",
+      "linked_phd_programs": []
+    },
+    {
+      "rank": 115,
+      "supervisor_id": "https://openalex.org/A5053988869",
+      "name": "Jacob Nattermann",
+      "institution": "University of Bonn",
+      "country": "DE",
+      "contact_email": null,
+      "research_focus": [
+        "Medicine",
+        "Biology",
+        "Virology",
+        "Internal medicine",
+        "Immunology"
+      ],
+      "area": "representation learning",
+      "tier": "reach",
+      "scores": {
+        "overall": 0.452,
+        "relevance": 0.0,
+        "seniority": 1.0,
+        "evidence": 1.0,
+        "recent": 0.5,
+        "feedback_prior": 0.0,
+        "institution_prior": 0.0,
+        "area_prior": 0.0,
+        "country": "DE"
+      },
+      "evidence": [
+        {
+          "kind": "paper",
+          "title": "Swarm Learning for decentralized and confidential clinical machine learning",
+          "url": "https://doi.org/10.1038/s41586-021-03583-3",
+          "year": 2021,
+          "match_reason": "Matches representation learning through title/concept overlap and appears in a target-country authorship."
+        }
+      ],
+      "why_match": "Jacob Nattermann's paper 'Swarm Learning for decentralized and confidential clinical machine learning' aligns with your focus on representation learning; it connects well to your background in machine. This makes the outreach specific rather than generic.",
+      "linked_phd_programs": []
+    },
+    {
+      "rank": 116,
+      "supervisor_id": "https://openalex.org/A5085408217",
+      "name": "Dirk Skowasch",
+      "institution": "University of Bonn",
+      "country": "DE",
+      "contact_email": null,
+      "research_focus": [
+        "Medicine",
+        "Cardiology",
+        "Internal medicine",
+        "Pathology",
+        "Lung"
+      ],
+      "area": "representation learning",
+      "tier": "reach",
+      "scores": {
+        "overall": 0.452,
+        "relevance": 0.0,
+        "seniority": 1.0,
+        "evidence": 1.0,
+        "recent": 0.5,
+        "feedback_prior": 0.0,
+        "institution_prior": 0.0,
+        "area_prior": 0.0,
+        "country": "DE"
+      },
+      "evidence": [
+        {
+          "kind": "paper",
+          "title": "Swarm Learning for decentralized and confidential clinical machine learning",
+          "url": "https://doi.org/10.1038/s41586-021-03583-3",
+          "year": 2021,
+          "match_reason": "Matches representation learning through title/concept overlap and appears in a target-country authorship."
+        }
+      ],
+      "why_match": "Dirk Skowasch's paper 'Swarm Learning for decentralized and confidential clinical machine learning' aligns with your focus on representation learning; it connects well to your background in machine. This makes the outreach specific rather than generic.",
+      "linked_phd_programs": []
+    },
+    {
+      "rank": 117,
+      "supervisor_id": "https://openalex.org/A5080262638",
+      "name": "Julia Stingl",
+      "institution": "RWTH Aachen University",
+      "country": "DE",
+      "contact_email": null,
+      "research_focus": [
+        "Medicine",
+        "Biology",
+        "Internal medicine",
+        "Gene",
+        "Genetics"
+      ],
+      "area": "representation learning",
+      "tier": "safety",
+      "scores": {
+        "overall": 0.4492,
+        "relevance": 0.0,
+        "seniority": 0.9891,
+        "evidence": 1.0,
+        "recent": 0.5,
+        "feedback_prior": 0.0,
+        "institution_prior": 0.0,
+        "area_prior": 0.0,
+        "country": "DE"
+      },
+      "evidence": [
+        {
+          "kind": "paper",
+          "title": "Swarm Learning for decentralized and confidential clinical machine learning",
+          "url": "https://doi.org/10.1038/s41586-021-03583-3",
+          "year": 2021,
+          "match_reason": "Matches representation learning through title/concept overlap and appears in a target-country authorship."
+        }
+      ],
+      "why_match": "Julia Stingl's paper 'Swarm Learning for decentralized and confidential clinical machine learning' aligns with your focus on representation learning; it connects well to your background in machine. This makes the outreach specific rather than generic.",
+      "linked_phd_programs": []
+    },
+    {
+      "rank": 118,
+      "supervisor_id": "https://openalex.org/A5001270504",
+      "name": "David A. Shamma",
+      "institution": "Centrum Wiskunde & Informatica",
+      "country": "NL",
+      "contact_email": null,
+      "research_focus": [
+        "Computer science",
+        "Multimedia",
+        "World Wide Web",
+        "Artificial intelligence",
+        "Psychology"
+      ],
+      "area": "computer vision",
+      "tier": "safety",
+      "scores": {
+        "overall": 0.4478,
+        "relevance": 0.1667,
+        "seniority": 0.8762,
+        "evidence": 1.0,
+        "recent": 0.1,
+        "feedback_prior": 0.0,
+        "institution_prior": 0.0,
+        "area_prior": 0.0,
+        "country": "NL"
+      },
+      "evidence": [
+        {
+          "kind": "paper",
+          "title": "Visual Genome: Connecting Language and Vision Using Crowdsourced Dense Image Annotations",
+          "url": "https://doi.org/10.1007/s11263-016-0981-7",
+          "year": 2017,
+          "match_reason": "Matches computer vision through title/concept overlap and appears in a target-country authorship."
+        }
+      ],
+      "why_match": "David A. Shamma's paper 'Visual Genome: Connecting Language and Vision Using Crowdsourced Dense Image Annotations' aligns with your focus on computer vision; it connects well to your background in computer vision. This makes the outreach specific rather than generic.",
+      "linked_phd_programs": []
+    },
+    {
+      "rank": 119,
+      "supervisor_id": "https://openalex.org/A5046779014",
+      "name": "James Oldfield",
+      "institution": "Queen Mary University of London",
+      "country": "GB",
+      "contact_email": null,
+      "research_focus": [
+        "Computer science",
+        "Mathematics",
+        "Artificial intelligence",
+        "Machine learning",
+        "Pure mathematics"
+      ],
+      "area": "computer vision",
+      "tier": "safety",
+      "scores": {
+        "overall": 0.444,
+        "relevance": 0.4472,
+        "seniority": 0.5074,
+        "evidence": 0.7074,
+        "recent": 0.5,
+        "feedback_prior": 0.0,
+        "institution_prior": 0.0,
+        "area_prior": 0.0,
+        "country": "GB"
+      },
+      "evidence": [
+        {
+          "kind": "paper",
+          "title": "Tensor Methods in Computer Vision and Deep Learning",
+          "url": "https://doi.org/10.1109/jproc.2021.3074329",
+          "year": 2021,
+          "match_reason": "Matches computer vision through title/concept overlap and appears in a target-country authorship."
+        }
+      ],
+      "why_match": "James Oldfield's paper 'Tensor Methods in Computer Vision and Deep Learning' aligns with your focus on computer vision; it connects well to your background in computer vision. This makes the outreach specific rather than generic.",
+      "linked_phd_programs": []
+    },
+    {
+      "rank": 120,
+      "supervisor_id": "https://openalex.org/A5078832295",
+      "name": "Mohamed R. Ibrahim",
+      "institution": "University College London",
+      "country": "GB",
+      "contact_email": null,
+      "research_focus": [
+        "Computer science",
+        "Artificial intelligence",
+        "Geography",
+        "Engineering",
+        "Mathematics"
+      ],
+      "area": "computer vision",
+      "tier": "safety",
+      "scores": {
+        "overall": 0.4415,
+        "relevance": 0.3162,
+        "seniority": 0.6709,
+        "evidence": 0.837,
+        "recent": 0.3,
+        "feedback_prior": 0.0,
+        "institution_prior": 0.0,
+        "area_prior": 0.0,
+        "country": "GB"
+      },
+      "evidence": [
+        {
+          "kind": "paper",
+          "title": "Understanding cities with machine eyes: A review of deep computer vision in urban analytics",
+          "url": "https://doi.org/10.1016/j.cities.2019.102481",
+          "year": 2019,
+          "match_reason": "Matches computer vision through title/concept overlap and appears in a target-country authorship."
+        }
+      ],
+      "why_match": "Mohamed R. Ibrahim's paper 'Understanding cities with machine eyes: A review of deep computer vision in urban analytics' aligns with your focus on computer vision; it connects well to your background in machine. This makes the outreach specific rather than generic.",
+      "linked_phd_programs": []
+    }
+  ]
+}

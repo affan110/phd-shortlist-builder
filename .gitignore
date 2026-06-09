@@ -1,0 +1,18 @@
+# Python cache and compiled files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# OpenAlex / HTTP cache files
+.cache/
+
+# Local state / feedback tracking
+state/
+
+# Environment files
+.env
+*.env
+
+# VS Code and editor settings
+.vscode/
+.idea/
